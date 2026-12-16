@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-16T03:52:21Z",
+  "version": "2026-12-16T19:04:26Z",
   "categories": [
     {
       "id": "anxiety.restless",
@@ -21,18 +21,18 @@
           "duration": "PT3H4M40S"
         },
         {
-          "videoId": "feQn-0ObCAM",
-          "title": "실제 신경 정신과에서 사용하는 심신 뇌파 안정과 숙면에 효과가 있는 음악 🎵 머리아플때듣는음악,편안한 음악,스트레스 해소음악",
-          "channel": "Relax Gently",
-          "publishedAt": "2022-05-27T14:00:30Z",
-          "duration": "PT10H6M9S"
-        },
-        {
           "videoId": "292XpV3vum0",
           "title": "𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭 머리가 복잡할 때 듣는 음악 🎧 ⎮ 당신을 위해 선곡한 잔잔하고 차분한 피아노 연주곡 플레이리스트",
           "channel": "율다우피아노 Yuldau Piano",
           "publishedAt": "2025-03-16T22:00:01Z",
           "duration": "PT3H12M19S"
+        },
+        {
+          "videoId": "feQn-0ObCAM",
+          "title": "실제 신경 정신과에서 사용하는 심신 뇌파 안정과 숙면에 효과가 있는 음악 🎵 머리아플때듣는음악,편안한 음악,스트레스 해소음악",
+          "channel": "Relax Gently",
+          "publishedAt": "2022-05-27T14:00:30Z",
+          "duration": "PT10H6M9S"
         },
         {
           "videoId": "4-9gp1puvMI",
@@ -56,11 +56,32 @@
           "duration": "PT6H12S"
         },
         {
+          "videoId": "tiqOav8yjtg",
+          "title": "불안을 달래주는 이루마 명곡ㅣIt’s Your Day, River Flows in You, May beㅣ🎥 𝟰𝗸 𝐩𝐥𝐚𝐲𝐥𝐢𝐬𝐭",
+          "channel": "Ending Credits",
+          "publishedAt": "2025-12-31T06:11:44Z",
+          "duration": "PT56M54S"
+        },
+        {
           "videoId": "HbAQP29d1Tc",
           "title": "Playlist 마음에 여백을 두는 일",
           "channel": "for reading club",
           "publishedAt": "2025-11-22T11:00:37Z",
           "duration": "PT2H1M31S"
+        },
+        {
+          "videoId": "yoF3HbE-MsI",
+          "title": "깊은 불안을 달래는 얕은 새벽🌙어둑하고 안온한 피아노 앰비언트 asmr (1시간)",
+          "channel": "낮잠 NZ Ambience",
+          "publishedAt": "2023-04-02T12:04:51Z",
+          "duration": "PT1H1S"
+        },
+        {
+          "videoId": "UMcqpEuMUrs",
+          "title": "마음이 조급할 때 듣는 브금",
+          "channel": "지꿍 ",
+          "publishedAt": "2024-10-03T03:23:21Z",
+          "duration": "PT1H1M3S"
         },
         {
           "videoId": "ZFfqrXv1zzY",
@@ -77,18 +98,18 @@
           "duration": "PT57M59S"
         },
         {
-          "videoId": "-1fz93Yg0I4",
-          "title": "세상은 너무 시끄럽고 나는 너무 예민했다",
-          "channel": "일상의 효정",
-          "publishedAt": "2024-11-14T14:06:51Z",
-          "duration": "PT6H5M38S"
+          "videoId": "PqO1wrxNh4E",
+          "title": "𝑷𝒍𝒂𝒚𝒍𝒊𝒔𝒕 (가사X) 불안을 지워내는 방법은 그냥 하는 것 — 장시간 공부용 피아노 플리 🎹 집중력 유지 BGM",
+          "channel": "onia music 오니아 뮤직",
+          "publishedAt": "2026-05-02T12:15:00Z",
+          "duration": "PT2H30M23S"
         },
         {
-          "videoId": "UMcqpEuMUrs",
-          "title": "마음이 조급할 때 듣는 브금",
-          "channel": "지꿍 ",
-          "publishedAt": "2024-10-03T03:23:21Z",
-          "duration": "PT1H1M3S"
+          "videoId": "2XE_lxZ5vgI",
+          "title": "불안을 잠재우고 평안과 은혜을 채워주는 찬송가 연주 + 모닥불♨ㅣ공부음악, 기도음악, 심신안정ㅣstaring at a fire while  listening to hymns",
+          "channel": "잘잘법 :잘 믿고 잘 사는 법",
+          "publishedAt": "2022-09-06T10:00:01Z",
+          "duration": "PT4H53M6S"
         },
         {
           "videoId": "62fyuzX_KXU",
@@ -96,6 +117,20 @@
           "channel": "브레인소다 ",
           "publishedAt": "2021-07-01T05:53:06Z",
           "duration": "PT15M53S"
+        },
+        {
+          "videoId": "-1fz93Yg0I4",
+          "title": "세상은 너무 시끄럽고 나는 너무 예민했다",
+          "channel": "일상의 효정",
+          "publishedAt": "2024-11-14T14:06:51Z",
+          "duration": "PT6H5M38S"
+        },
+        {
+          "videoId": "zk1uyqsXe40",
+          "title": "치유 명상음악 연속듣기 | 마음이 편안해지는 음악 | 스트레스 해소 음악 | 이완 효과가 있는 음악 | 잠잘때 듣는 음악 휴식을 위한 명상음악연속듣기",
+          "channel": "Beautiful Relaxing Piano",
+          "publishedAt": "2022-01-17T15:58:08Z",
+          "duration": "PT11H54M58S"
         },
         {
           "videoId": "2HhvS8A0RFQ",
@@ -110,41 +145,6 @@
           "channel": "Music Drawing",
           "publishedAt": "2022-03-28T11:00:09Z",
           "duration": "PT8H33M41S"
-        },
-        {
-          "videoId": "GSF3OHqPmw4",
-          "title": "근심과 걱정을 없애주는 수면음악, 편안한 명상음악 'starlight falls'",
-          "channel": "힐링앤뮤직 Healing and Music",
-          "publishedAt": "2022-02-07T12:16:15Z",
-          "duration": "PT8H39M12S"
-        },
-        {
-          "videoId": "2XE_lxZ5vgI",
-          "title": "불안을 잠재우고 평안과 은혜을 채워주는 찬송가 연주 + 모닥불♨ㅣ공부음악, 기도음악, 심신안정ㅣstaring at a fire while  listening to hymns",
-          "channel": "잘잘법 :잘 믿고 잘 사는 법",
-          "publishedAt": "2022-09-06T10:00:01Z",
-          "duration": "PT4H53M6S"
-        },
-        {
-          "videoId": "RtPwBk0pqKE",
-          "title": "[명상음악] 우와 진짜 놀랍다. 하루10분 만병을 치료 해주는 힐링 명상 기치료 음악 및 영상, 스트레스 해소 음악, 긴장이완음악, 편안한 음악 (치유음악)",
-          "channel": "Relaxing Music Korea",
-          "publishedAt": "2020-04-05T20:00:04Z",
-          "duration": "PT6H3M6S"
-        },
-        {
-          "videoId": "zk1uyqsXe40",
-          "title": "치유 명상음악 연속듣기 | 마음이 편안해지는 음악 | 스트레스 해소 음악 | 이완 효과가 있는 음악 | 잠잘때 듣는 음악 휴식을 위한 명상음악연속듣기",
-          "channel": "Beautiful Relaxing Piano",
-          "publishedAt": "2022-01-17T15:58:08Z",
-          "duration": "PT11H54M58S"
-        },
-        {
-          "videoId": "V6ddys2bMjA",
-          "title": "《𝐂𝐂𝐌 모음집》두렵고 떨리는 마음을 안정시켜주는 찬양 12곡ㅣ호연하다",
-          "channel": "호연하다",
-          "publishedAt": "2025-01-30T04:00:20Z",
-          "duration": "PT1H4M11S"
         }
       ]
     },
@@ -343,18 +343,18 @@
           "duration": "PT18M20S"
         },
         {
-          "videoId": "PwXYtw7WZ48",
-          "title": "수면유도 명상 31 - 뇌신경계 이완 명상 (종합)",
-          "channel": "김주환의 내면소통 INZEUM",
-          "publishedAt": "2023-01-31T14:33:10Z",
-          "duration": "PT28M1S"
-        },
-        {
           "videoId": "LrE1vB_DrLw",
           "title": "[따라해보세요] 뇌파 안정, 부교감신경 활성화되는 호흡 집중 명상",
           "channel": "오상신경외과의원",
           "publishedAt": "2024-04-06T10:00:25Z",
           "duration": "PT7M33S"
+        },
+        {
+          "videoId": "PwXYtw7WZ48",
+          "title": "수면유도 명상 31 - 뇌신경계 이완 명상 (종합)",
+          "channel": "김주환의 내면소통 INZEUM",
+          "publishedAt": "2023-01-31T14:33:10Z",
+          "duration": "PT28M1S"
         },
         {
           "videoId": "G8vXmIqMZJw",
@@ -392,13 +392,6 @@
           "duration": "PT3H10S"
         },
         {
-          "videoId": "ZgjFo_w_u_w",
-          "title": "명상의 기초 , 휴식과 심호흡 명상  '호흡과 이완'｜Relax Meditation ｜감성명상채널 【마음의 정원사】",
-          "channel": "Be Yourself Institute I 마인드 가드닝",
-          "publishedAt": "2020-04-21T13:41:41Z",
-          "duration": "PT13M59S"
-        },
-        {
           "videoId": "cZ-B3SVzai4",
           "title": "호흡만 챙겨도 삶이 달라져요(#호흡명상_15분)",
           "channel": "샨티TV",
@@ -420,6 +413,13 @@
           "duration": "PT17M32S"
         },
         {
+          "videoId": "w22jkSr0GS0",
+          "title": "10→1 심호흡 카운트로 깊숙이 이완 │ 완전한 건강을 여는 밤 명상",
+          "channel": "조 실바 명상과 치유",
+          "publishedAt": "2025-09-29T01:01:04Z",
+          "duration": "PT16M26S"
+        },
+        {
           "videoId": "8hP_G0cmNmU",
           "title": "[playlist]니가 뭔데 나를 평가해 , 자신감 상승곡선 노래모음 ⤴️⤴️",
           "channel": "𝙃𝙔𝙐𝙉𝙉𝙀",
@@ -427,18 +427,18 @@
           "duration": "PT29M58S"
         },
         {
-          "videoId": "PEyYF-1l51c",
-          "title": "{𝑷𝑳𝑨𝒀𝑳𝑰𝑺𝑻} 자존감 올라가는 플레이리스트",
-          "channel": "머랭",
-          "publishedAt": "2026-09-19T15:39:02Z",
-          "duration": "PT16M24S"
-        },
-        {
           "videoId": "-Xsk0T0z2qo",
           "title": "💖 자존감 200% 풀충전해주는 노래 | 𝗠𝗲𝗴𝗵𝗮𝗻 𝗧𝗿𝗮𝗶𝗻𝗼𝗿 - 𝗠𝗲 𝗧𝗼𝗼 (한글 가사/해석/자막/lyrics)",
           "channel": "딘또",
           "publishedAt": "2022-02-13T08:51:54Z",
           "duration": "PT3M8S"
+        },
+        {
+          "videoId": "Ix8xGCIb9fE",
+          "title": "[𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭🎵] 자신감 생기는 노래 | 전투력 상승하는 출근길 플레이리스트",
+          "channel": "conceptpli",
+          "publishedAt": "2026-04-27T22:00:17Z",
+          "duration": "PT2H8M24S"
         }
       ]
     },
@@ -455,6 +455,13 @@
           "duration": "PT12M29S"
         },
         {
+          "videoId": "FX57hh1EV6w",
+          "title": "스트레스 풀리는 음식 5가지 먹었습니다!! 불닭 먹으면 풀리나?!",
+          "channel": "파뿌리",
+          "publishedAt": "2025-09-24T09:00:19Z",
+          "duration": "PT17M28S"
+        },
+        {
           "videoId": "9bHLr1Hpy0I",
           "title": "비 오는 날 시골 아궁이 장작 타는 소리 | 불면증 해소 스트레스 완화 수면 ASMR",
           "channel": "소리바구니 SoriBaguni ASMR",
@@ -469,18 +476,18 @@
           "duration": "PT2H32M31S"
         },
         {
-          "videoId": "Tr5-cBvP22g",
-          "title": "기분전환 200%🔥 도파민 터지는, 신나는 노래들🎧 | EDM | Playlist | 클럽음악 | 노동요 | 플레이리스트",
-          "channel": "DJ Corgi",
-          "publishedAt": "2026-05-27T22:00:02Z",
-          "duration": "PT2H30M51S"
-        },
-        {
           "videoId": "nlS6YOuVwi0",
           "title": "[신나는 힐링 댄스곡 30곡 연속듣기 no.1] 🎧 누구나 듣기 편한 기분 좋은 신나는 힐링 댄스곡 모음, 🎧 쉴 때, 일할 때, 드라이브 할 때, 가을에 듣기 좋은 노래 모음.",
           "channel": "행복",
           "publishedAt": "2025-10-21T22:01:05Z",
           "duration": "PT4H50M34S"
+        },
+        {
+          "videoId": "Tr5-cBvP22g",
+          "title": "기분전환 200%🔥 도파민 터지는, 신나는 노래들🎧 | EDM | Playlist | 클럽음악 | 노동요 | 플레이리스트",
+          "channel": "DJ Corgi",
+          "publishedAt": "2026-05-27T22:00:02Z",
+          "duration": "PT2H30M51S"
         },
         {
           "videoId": "a4ECAYdyjuU",
@@ -504,11 +511,11 @@
           "duration": "PT1H44M11S"
         },
         {
-          "videoId": "_F78rw1jy2M",
-          "title": "[#again_playlist] 날씨 좋은 날☀️, 피크닉 가서 들으면 기분 좋아지는 플레이리스트 🌿 | KBS 방송",
-          "channel": "Again 가요톱10 : KBS KPOP Classic",
-          "publishedAt": "2024-04-18T12:00:06Z",
-          "duration": "PT1H25M41S"
+          "videoId": "HGia_U1xFKg",
+          "title": "[1시간] 신나고 경쾌한 시원청량 뉴에이지 음악 힐링 음악 모음│Duggy Music 모음",
+          "channel": "DUGGY MUSIC",
+          "publishedAt": "2021-06-11T06:29:01Z",
+          "duration": "PT1H21S"
         },
         {
           "videoId": "swpn1rsIUFw",
@@ -518,11 +525,18 @@
           "duration": "PT3H24M24S"
         },
         {
-          "videoId": "JxgQwEVlih0",
-          "title": "Playlist 🎧 기분 200% UP🔥신나는 팝송 | 노동요 플레이리스트",
-          "channel": "Breve Joy",
-          "publishedAt": "2025-08-25T22:58:02Z",
-          "duration": "PT4H32M26S"
+          "videoId": "DstfDqTjPIE",
+          "title": "𝘱𝘭𝘢𝘺𝘭𝘪𝘴𝘵 오늘 제일 잘 될 사람 바로 나 ✌🏻🍀 | 듣자마자 기분 좋아지는 봄 플리",
+          "channel": "seroma room",
+          "publishedAt": "2026-03-03T01:00:15Z",
+          "duration": "PT9H15M49S"
+        },
+        {
+          "videoId": "mg5OWdP3DL8",
+          "title": "𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭 틀기만 해도 기분이 좋아지는 플리☀️🌿 (광고없음) 국내 노래 모음",
+          "channel": "오늘의 플리",
+          "publishedAt": "2026-08-13T04:38:32Z",
+          "duration": "PT10H3M24S"
         },
         {
           "videoId": "Ikf2F1NzZoE",
@@ -532,18 +546,11 @@
           "duration": "PT2H19M46S"
         },
         {
-          "videoId": "5U667t83ofs",
-          "title": "신나는 댄스 히트곡 연속 듣기, 90년 2000년대 댄스곡, 운동할때 듣는 신나는 음악, 운전할때 듣는 화려한 노래",
-          "channel": "음악예술단 사노라면",
-          "publishedAt": "2026-04-01T00:26:47Z",
-          "duration": "PT49M15S"
-        },
-        {
-          "videoId": "14pwlqOnnhk",
-          "title": "🎵 듣다 보면 춤추게 되는 노래 | 신나는 복고댄스  | 1시간 Playlist 🎧",
-          "channel": "7080 정미의 가요방",
-          "publishedAt": "2026-09-23T23:01:38Z",
-          "duration": "PT1H2M9S"
+          "videoId": "JxgQwEVlih0",
+          "title": "Playlist 🎧 기분 200% UP🔥신나는 팝송 | 노동요 플레이리스트",
+          "channel": "Breve Joy",
+          "publishedAt": "2025-08-25T22:58:02Z",
+          "duration": "PT4H32M26S"
         },
         {
           "videoId": "QY0C7WO13d0",
@@ -553,39 +560,32 @@
           "duration": "PT3H27M24S"
         },
         {
-          "videoId": "_J6J4LVYZnA",
-          "title": "응답하라 1990년대 댄스곡 모음집💚90년대 댄스곡 - 2000년대 히트곡 - 90년대 히트곡 - 댄스곡 연속듣기 - 신나는댄스곡모음 💚 신나는 댄스곡모음",
-          "channel": "신나는 노래 모음 90-2000",
-          "publishedAt": "2022-09-28T21:00:13Z",
-          "duration": "PT53M38S"
+          "videoId": "14pwlqOnnhk",
+          "title": "🎵 듣다 보면 춤추게 되는 노래 | 신나는 복고댄스  | 1시간 Playlist 🎧",
+          "channel": "7080 정미의 가요방",
+          "publishedAt": "2026-09-23T23:01:38Z",
+          "duration": "PT1H2M9S"
         },
         {
-          "videoId": "whggKiGBSx4",
-          "title": "[playlist] 일하다 어깨 들썩이는 케이팝 노동요 || 4K MV",
-          "channel": "노래듣는 고영희",
-          "publishedAt": "2026-08-05T03:46:31Z",
-          "duration": "PT2H28M27S"
+          "videoId": "_F78rw1jy2M",
+          "title": "[#again_playlist] 날씨 좋은 날☀️, 피크닉 가서 들으면 기분 좋아지는 플레이리스트 🌿 | KBS 방송",
+          "channel": "Again 가요톱10 : KBS KPOP Classic",
+          "publishedAt": "2024-04-18T12:00:06Z",
+          "duration": "PT1H25M41S"
         },
         {
-          "videoId": "DqVishhW3aA",
-          "title": "[Playlist] 장르 안따지고 기분 좋아지는 여름 띵곡 싹 다 모았다🌊✨💝 | 하루종일 틀어놓으면 짜증지수 날라가는 국내 노래모음 | 노동요 카페 매장음악 플레이리스트",
-          "channel": "남자사람친구",
-          "publishedAt": "2025-07-06T21:30:06Z",
-          "duration": "PT2H31M34S"
+          "videoId": "lQhSefrjtUE",
+          "title": "희망찬 아침을 만들어주는 아침에 듣기 좋은 노래 10곡  - Heony`s Music Cafe",
+          "channel": "친절한이사장",
+          "publishedAt": "2020-07-27T03:00:07Z",
+          "duration": "PT39M5S"
         },
         {
-          "videoId": "9seBXlgHd-M",
-          "title": "신나는노래 - 댄스곡 연속듣기 ♫ 90년대 댄스곡 모음 ♫ 운동할때 듣는음악 신나는노래 ♫ 광고없는 노래",
-          "channel": "한국의 음악혼 - Korean Dance",
-          "publishedAt": "2024-04-01T22:00:12Z",
-          "duration": "PT1H25M38S"
-        },
-        {
-          "videoId": "GBoDm1KilP8",
-          "title": "[𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭] 외출 준비할 때 틀어놓으면 텐션 UP!🙌 기분 전환 팝송 플레이리스트❤️‍🔥",
-          "channel": "쩌리뮤직 ᴊᴜsᴛʟɪsᴛᴇɴᴛᴏᴛʜᴇᴍᴜsɪᴄ",
-          "publishedAt": "2022-08-17T07:57:38Z",
-          "duration": "PT28M34S"
+          "videoId": "5U667t83ofs",
+          "title": "신나는 댄스 히트곡 연속 듣기, 90년 2000년대 댄스곡, 운동할때 듣는 신나는 음악, 운전할때 듣는 화려한 노래",
+          "channel": "음악예술단 사노라면",
+          "publishedAt": "2026-04-01T00:26:47Z",
+          "duration": "PT49M15S"
         }
       ]
     },
@@ -595,41 +595,6 @@
       "label": "억울함",
       "videos": [
         {
-          "videoId": "K2Dsbca4AP4",
-          "title": "마음이 편안해지는 클래식피아노 10시간 모음 수면,명상,휴식,공부,요가 [중간광고없음]",
-          "channel": "마인드피아노 MIND PIANO",
-          "publishedAt": "2021-11-01T10:09:04Z",
-          "duration": "PT10H1M7S"
-        },
-        {
-          "videoId": "LEipUYfEo7Q",
-          "title": "초록의 힘 🎵마음을 맑게 채우는 힐링 피아노 | 스트레스 해소 · 편안한 휴식 · 카페음악 | Relaxing Piano",
-          "channel": "Romua 로무아",
-          "publishedAt": "2026-07-16T23:30:33Z",
-          "duration": "PT3H38S"
-        },
-        {
-          "videoId": "oi9hvbWm1Aw",
-          "title": "10분 만에 마음이 정화돼요🌿플루트 치유음악+티벳 풍경🎵 | 5시간, 치유명상음악, 힐링음악 | Relaxing Music, Healing Music",
-          "channel": "살구사운드 SalguSound",
-          "publishedAt": "2026-07-20T23:15:37Z",
-          "duration": "PT5H17M15S"
-        },
-        {
-          "videoId": "rC-uB6IhZkM",
-          "title": "막힌 일들이 술술 풀리는 무의식 정화 차크라 음악ㅣ432hz+639hzㅣ주파수ㅣ연애운ㅣ금전운ㅣ수면유도",
-          "channel": "에너지힐링 Energy Healing",
-          "publishedAt": "2024-10-04T13:40:32Z",
-          "duration": "PT3H33M22S"
-        },
-        {
-          "videoId": "r0jtXc1Y-jE",
-          "title": "😊 아침부터 기분 좋게 행복해지는 노래 모음 🎧 가볍게 흥얼거리는 기분 좋게 행복한 노래 모음",
-          "channel": "행복",
-          "publishedAt": "2026-08-21T22:00:16Z",
-          "duration": "PT1H56M22S"
-        },
-        {
           "videoId": "IHt4kgF-Ytk",
           "title": "마음이 편안해지는 힐링음악 3시간 🎵 아침음악, 편안한음악, 스트레스해소음악 (Winter Love)",
           "channel": "힐링트리뮤직 Healing Tree Music & Sounds",
@@ -637,67 +602,18 @@
           "duration": "PT3H1M30S"
         },
         {
-          "videoId": "zk1uyqsXe40",
-          "title": "치유 명상음악 연속듣기 | 마음이 편안해지는 음악 | 스트레스 해소 음악 | 이완 효과가 있는 음악 | 잠잘때 듣는 음악 휴식을 위한 명상음악연속듣기",
-          "channel": "Beautiful Relaxing Piano",
-          "publishedAt": "2022-01-17T15:58:08Z",
-          "duration": "PT11H54M58S"
-        },
-        {
-          "videoId": "9bZIH9fRG5w",
-          "title": "[중간광고없음] 🍃 아무도 날 찾지 않는 숲속 | 마음이 편안해지는 피아노 | BGM | 힐링, 휴식, 집중",
-          "channel": "Riae & Piano",
-          "publishedAt": "2026-07-22T23:00:30Z",
-          "duration": "PT3H1M23S"
-        },
-        {
-          "videoId": "es3vIWdiyZA",
-          "title": "\"가장 포근했던 여름밤처럼\" 마음이 쉬는 수면음악",
-          "channel": "Music Drawing",
-          "publishedAt": "2026-07-16T11:45:12Z",
-          "duration": "PT8H45M10S"
-        },
-        {
-          "videoId": "PBrPG1ZKKCM",
-          "title": "🎵 그냥 틀어놓기만 해도, 아무 일 없어도 마음이 좋은 음악",
-          "channel": "Mira Lush",
-          "publishedAt": "2025-05-14T13:25:00Z",
-          "duration": "PT7H23M53S"
-        },
-        {
-          "videoId": "UMcqpEuMUrs",
-          "title": "마음이 조급할 때 듣는 브금",
-          "channel": "지꿍 ",
-          "publishedAt": "2024-10-03T03:23:21Z",
-          "duration": "PT1H1M3S"
-        },
-        {
-          "videoId": "vsWDyil25rI",
-          "title": "❄️ 눈 내리는 숲속의 겨울 클래식 | 마음이 편안해지는 아름다운 겨울 음악 | 아침·독서·휴식 | Relaxing Winter Classical Music",
-          "channel": "Moonlight replay",
-          "publishedAt": "2026-11-24T08:34:38Z",
-          "duration": "PT1H15M53S"
-        },
-        {
-          "videoId": "7IPaQoQyvRc",
-          "title": "마음의 안정을 위한 수면음악 | 불안함과 걱정, 스트레스 해소음악, 명상음악",
+          "videoId": "ZQWrleq-NhQ",
+          "title": "마음이 편안해지는 힐링음악☁숲 속 휴식음악,모닥불 소리,스트레스 해소음악,명상음악 - \"With Coffee\"",
           "channel": "뮤직 메이트 Music Mate",
-          "publishedAt": "2023-04-07T12:00:10Z",
-          "duration": "PT9H21M39S"
+          "publishedAt": "2021-01-03T06:00:19Z",
+          "duration": "PT3H16M2S"
         },
         {
-          "videoId": "ZFfqrXv1zzY",
-          "title": "편안한 음악은 불안한 마음을 치유합니다 - 부정적인 감정을 없애고, 마음을 정화하고, 스트레스와 불안을 즉시 없애줍 (3시간 명상음악 + 최상의 숙면)",
+          "videoId": "npqwKtWqNds",
+          "title": "이 음악을 들으면 모든 걱정이 사라질 거예요 [효과100%] - 마음이 편안해지는 힐링음악, 스트레스 해소, 수면, 명상음악",
           "channel": "Yunchan Lim - 수면 음악 프로듀서",
-          "publishedAt": "2025-08-06T21:00:44Z",
-          "duration": "PT3H2M58S"
-        },
-        {
-          "videoId": "quUl8dlKA8E",
-          "title": "깊은 안정을 돕는 릴렉스음악 °• 잔잔하고 평온한 시간",
-          "channel": "Tempo:rest",
-          "publishedAt": "2022-12-05T00:00:28Z",
-          "duration": "PT1H35M19S"
+          "publishedAt": "2025-06-18T23:00:54Z",
+          "duration": "PT1H2M4S"
         },
         {
           "videoId": "RtPwBk0pqKE",
@@ -707,18 +623,11 @@
           "duration": "PT6H3M6S"
         },
         {
-          "videoId": "xbUB-eB5wQ0",
-          "title": "모든 일이 잘 풀리는 아침을 여는 음악 | 긍정적인 마음이 현실이 되는 시간",
-          "channel": "LazyFlow",
-          "publishedAt": "2026-04-13T22:57:21Z",
-          "duration": "PT1H34M14S"
-        },
-        {
-          "videoId": "IMpXZFvdhQI",
-          "title": "마음이 복잡할 때 혼자 듣는 음악 | 라흐마니노프 감성의 첼로 연주",
-          "channel": "Country Pulse",
-          "publishedAt": "2026-10-01T04:17:39Z",
-          "duration": "PT35M12S"
+          "videoId": "rC-uB6IhZkM",
+          "title": "막힌 일들이 술술 풀리는 무의식 정화 차크라 음악ㅣ432hz+639hzㅣ주파수ㅣ연애운ㅣ금전운ㅣ수면유도",
+          "channel": "에너지힐링 Energy Healing",
+          "publishedAt": "2024-10-04T13:40:32Z",
+          "duration": "PT3H33M22S"
         },
         {
           "videoId": "feQn-0ObCAM",
@@ -728,11 +637,102 @@
           "duration": "PT10H6M9S"
         },
         {
+          "videoId": "PBrPG1ZKKCM",
+          "title": "🎵 그냥 틀어놓기만 해도, 아무 일 없어도 마음이 좋은 음악",
+          "channel": "Mira Lush",
+          "publishedAt": "2025-05-14T13:25:00Z",
+          "duration": "PT7H23M53S"
+        },
+        {
+          "videoId": "pywxuQJk3vc",
+          "title": "숲을 걷는 효과🌿 10분만에 머리가 맑아져요  | 5시간, 치유음악, 힐링음악, 새소리  | White Noise, the sound of birds in the forest",
+          "channel": "살구사운드 SalguSound",
+          "publishedAt": "2025-04-14T02:45:05Z",
+          "duration": "PT5H5M5S"
+        },
+        {
+          "videoId": "quUl8dlKA8E",
+          "title": "깊은 안정을 돕는 릴렉스음악 °• 잔잔하고 평온한 시간",
+          "channel": "Tempo:rest",
+          "publishedAt": "2022-12-05T00:00:28Z",
+          "duration": "PT1H35M19S"
+        },
+        {
+          "videoId": "vsWDyil25rI",
+          "title": "❄️ 눈 내리는 숲속의 겨울 클래식 | 마음이 편안해지는 아름다운 겨울 음악 | 아침·독서·휴식 | Relaxing Winter Classical Music",
+          "channel": "Moonlight replay",
+          "publishedAt": "2026-11-24T08:34:38Z",
+          "duration": "PT1H15M53S"
+        },
+        {
+          "videoId": "zk1uyqsXe40",
+          "title": "치유 명상음악 연속듣기 | 마음이 편안해지는 음악 | 스트레스 해소 음악 | 이완 효과가 있는 음악 | 잠잘때 듣는 음악 휴식을 위한 명상음악연속듣기",
+          "channel": "Beautiful Relaxing Piano",
+          "publishedAt": "2022-01-17T15:58:08Z",
+          "duration": "PT11H54M58S"
+        },
+        {
+          "videoId": "qagD592YVjc",
+          "title": "마음이 안정되는 편안한 힐링음악 | 명상음악 연속듣기, 스트레스 해소 음악",
+          "channel": "에일린 mind yoga",
+          "publishedAt": "2022-06-06T11:00:21Z",
+          "duration": "PT1H31M43S"
+        },
+        {
           "videoId": "j99nm--mVIc",
           "title": "[Playlist] 마음이 편안해지는 대금 힐링음악☁숲 속 휴식음악,스트레스 해소음악,명상음악",
           "channel": "대금이누나 _Daegeumi Nuna",
           "publishedAt": "2024-06-24T12:30:07Z",
           "duration": "PT38M40S"
+        },
+        {
+          "videoId": "YaJiLIF25H0",
+          "title": "스트레스 뇌파 30% 감소, 면역력 증진 치유 명상음악 (Music Therapy) 피아노 ▶벚꽃음악 - Korea Meditation MUSIC",
+          "channel": "귓전명상 채환TV Healing Meditation ChaeHwanTV",
+          "publishedAt": "2020-04-05T13:30:11Z",
+          "duration": "PT3H19M6S"
+        },
+        {
+          "videoId": "UMcqpEuMUrs",
+          "title": "마음이 조급할 때 듣는 브금",
+          "channel": "지꿍 ",
+          "publishedAt": "2024-10-03T03:23:21Z",
+          "duration": "PT1H1M3S"
+        },
+        {
+          "videoId": "SwLSPgA1r2E",
+          "title": "아침부터 잘 풀리는 하루 🎵마음에 맑은 에너지를 채우는 힐링 피아노 | 스트레스 해소 · 편안한 휴식 · 카페음악 | Relaxing Piano",
+          "channel": "Romua 로무아",
+          "publishedAt": "2026-06-01T23:30:32Z",
+          "duration": "PT3H12S"
+        },
+        {
+          "videoId": "K2Dsbca4AP4",
+          "title": "마음이 편안해지는 클래식피아노 10시간 모음 수면,명상,휴식,공부,요가 [중간광고없음]",
+          "channel": "마인드피아노 MIND PIANO",
+          "publishedAt": "2021-11-01T10:09:04Z",
+          "duration": "PT10H1M7S"
+        },
+        {
+          "videoId": "r0jtXc1Y-jE",
+          "title": "😊 아침부터 기분 좋게 행복해지는 노래 모음 🎧 가볍게 흥얼거리는 기분 좋게 행복한 노래 모음",
+          "channel": "행복",
+          "publishedAt": "2026-08-21T22:00:16Z",
+          "duration": "PT1H56M22S"
+        },
+        {
+          "videoId": "7o7doLurSik",
+          "title": "마음이 지친 당신을 위한 위로곡 모음 | 《 나를 안아주는 노래》Comfort Songs for a Tired Heart | Melodies That Hold Me",
+          "channel": "트롯콜미 ",
+          "publishedAt": "2025-08-08T10:35:20Z",
+          "duration": "PT17M59S"
+        },
+        {
+          "videoId": "qdbyV3wVoLY",
+          "title": "[지니뮤직 PLAYLIST] 지치고 힘든 날, 위로가 되어줄 노래",
+          "channel": "GENIE MUSIC",
+          "publishedAt": "2019-11-15T09:00:18Z",
+          "duration": "PT51M55S"
         }
       ]
     },
@@ -945,18 +945,18 @@
           "duration": "PT5M37S"
         },
         {
-          "videoId": "KTIByn_rIWM",
-          "title": "\"오후에 일하지 마세요.\" 사람마다 다른 가장 똑똑해지는 시간ㅣ지식인초대석 EP.44 (김경일 교수 1부)",
-          "channel": "지식인사이드",
-          "publishedAt": "2025-07-05T01:00:19Z",
-          "duration": "PT26M15S"
-        },
-        {
           "videoId": "aUWdjFfint4",
           "title": "수면음악도 아니고 이렇게 잠이 오기는 처음이네요! 그리스 로마 신화 [신화의 숲] 들으니 마음이 편해지고 세상이 평화롭습니다!ㅣ중간 광고없는 오디오북ㅣ책 읽어주는 남자",
           "channel": "그 남자의 목소리",
           "publishedAt": "2024-08-07T13:30:01Z",
           "duration": "PT1H28M32S"
+        },
+        {
+          "videoId": "KTIByn_rIWM",
+          "title": "\"오후에 일하지 마세요.\" 사람마다 다른 가장 똑똑해지는 시간ㅣ지식인초대석 EP.44 (김경일 교수 1부)",
+          "channel": "지식인사이드",
+          "publishedAt": "2025-07-05T01:00:19Z",
+          "duration": "PT26M15S"
         },
         {
           "videoId": "3DSGXTxILbI",
@@ -987,13 +987,6 @@
           "duration": "PT1H14M49S"
         },
         {
-          "videoId": "qPc8M3A9fjU",
-          "title": "❄️ 첫눈 내린 낙엽송 숲을 걷는 🎻 산책하며 듣기 좋은 힐링 클래식 ｜첼로와 목관의 가을 클래식 ｜ 마음이 편안해지는 음악 Relaxaing classical music",
-          "channel": "Serulia daily classic",
-          "publishedAt": "2026-11-18T04:30:36Z",
-          "duration": "PT59M19S"
-        },
-        {
           "videoId": "0_7szm3Xers",
           "title": "대청호 오백리길 | 천천히 걷는 힐링 산책 | 청량한 매미소리에 저절로 힐링",
           "channel": "박스뷰 | PARK'S VIEW",
@@ -1006,6 +999,13 @@
           "channel": "이운정",
           "publishedAt": "2026-08-29T02:56:22Z",
           "duration": "PT10M38S"
+        },
+        {
+          "videoId": "qPc8M3A9fjU",
+          "title": "❄️ 첫눈 내린 낙엽송 숲을 걷는 🎻 산책하며 듣기 좋은 힐링 클래식 ｜첼로와 목관의 가을 클래식 ｜ 마음이 편안해지는 음악 Relaxaing classical music",
+          "channel": "Serulia daily classic",
+          "publishedAt": "2026-11-18T04:30:36Z",
+          "duration": "PT59M19S"
         },
         {
           "videoId": "E_WBjEFXzKU",
@@ -1043,13 +1043,6 @@
           "duration": "PT7M13S"
         },
         {
-          "videoId": "jFR45N7LsOM",
-          "title": "하와이여행 영상",
-          "channel": "그곳으로떠나고싶다",
-          "publishedAt": "2021-10-05T10:24:24Z",
-          "duration": "PT8M54S"
-        },
-        {
           "videoId": "KoxfTr9purs",
           "title": "시즈오카, 가와구치코 후지산 뷰스팟 여행 총정리❕그런데 현실적인 단점도 곁들인...",
           "channel": "나나제인, 똑똑한 여행",
@@ -1078,11 +1071,11 @@
           "duration": "PT22M19S"
         },
         {
-          "videoId": "fr4PRFYb4c4",
-          "title": "은퇴 후 마음이 허전할 때, 예순 라이더가 향하는 100km 명품 길 (남한강,남한산성)",
-          "channel": "굴러가는 세상",
-          "publishedAt": "2026-12-12T05:21:43Z",
-          "duration": "PT22M16S"
+          "videoId": "jFR45N7LsOM",
+          "title": "하와이여행 영상",
+          "channel": "그곳으로떠나고싶다",
+          "publishedAt": "2021-10-05T10:24:24Z",
+          "duration": "PT8M54S"
         },
         {
           "videoId": "Q39DuSX-yfU",
@@ -1106,18 +1099,18 @@
           "duration": "PT5M36S"
         },
         {
-          "videoId": "XT1_kwj64bo",
-          "title": "일상 속에서 작은 성취를 찾아가는 영어 학원 원장의 하루 ㅣ30대 학원 강사 vlog",
-          "channel": "에이펙스 영어학원 경주",
-          "publishedAt": "2026-03-24T06:17:26Z",
-          "duration": "PT18M2S"
-        },
-        {
           "videoId": "YbE1a3dYIq4",
           "title": "[VLOG] 강의 준비 속에서 찾은 작은 성취와 행복 ✨",
           "channel": "웰니스 유진🌿",
           "publishedAt": "2025-09-12T05:05:58Z",
           "duration": "PT5M5S"
+        },
+        {
+          "videoId": "XT1_kwj64bo",
+          "title": "일상 속에서 작은 성취를 찾아가는 영어 학원 원장의 하루 ㅣ30대 학원 강사 vlog",
+          "channel": "에이펙스 영어학원 경주",
+          "publishedAt": "2026-03-24T06:17:26Z",
+          "duration": "PT18M2S"
         },
         {
           "videoId": "fLuczuPL8Yo",
@@ -1141,18 +1134,18 @@
           "duration": "PT12M38S"
         },
         {
-          "videoId": "GUPw63RCuDY",
-          "title": "ENG SUB) Vlog. 직장인 브이로그. 학원강사의 여름방학+여름방학특강📚 제철과일 흡입하기🍑. 혼자 백화점🛍️. 순대 먹고 라면 먹고 매일 먹는 일상🍜. 바쁜데 살이 쪄요🥲",
-          "channel": "아주avec_jue",
-          "publishedAt": "2026-08-28T13:30:13Z",
-          "duration": "PT1H2M45S"
-        },
-        {
           "videoId": "tcvVE5hDGe4",
           "title": "VLOG 소원 성취한 일상 브이로그🎊이사도 가고 쉑쉑도 먹고 진로 고민도 끝! + 낯선 운동과의 사투,,, 사람 살려,,,",
           "channel": "아일라isla",
           "publishedAt": "2019-10-31T10:49:18Z",
           "duration": "PT19M23S"
+        },
+        {
+          "videoId": "GUPw63RCuDY",
+          "title": "ENG SUB) Vlog. 직장인 브이로그. 학원강사의 여름방학+여름방학특강📚 제철과일 흡입하기🍑. 혼자 백화점🛍️. 순대 먹고 라면 먹고 매일 먹는 일상🍜. 바쁜데 살이 쪄요🥲",
+          "channel": "아주avec_jue",
+          "publishedAt": "2026-08-28T13:30:13Z",
+          "duration": "PT1H2M45S"
         },
         {
           "videoId": "Y9nvc2UZaZw",
@@ -1162,6 +1155,13 @@
           "duration": "PT29M51S"
         },
         {
+          "videoId": "yIfq1hnMTg0",
+          "title": "직장인 워킹맘의 모닝 루틴 | 매일 꾸준히 공부하고 독서하는 원동력🔥 | 작은 성취, 큰 기쁨✨| 경제신문공부, 독서, 기록의 향연",
+          "channel": "이지라이프 EJ Life",
+          "publishedAt": "2026-06-06T07:38:20Z",
+          "duration": "PT21M11S"
+        },
+        {
           "videoId": "_xAP3L3a4lc",
           "title": "vlog | 독서브이로그 | 큰 마음을 먹고 가을을 보냈는데 왜 아직 가을이야 | 슬로 호시스 | 현실 남매 고양이 | 꼬마고양이들과 함께하는 일상 | ordinary days",
           "channel": "디오디너리앤, ann",
@@ -1169,11 +1169,11 @@
           "duration": "PT16M21S"
         },
         {
-          "videoId": "yIfq1hnMTg0",
-          "title": "직장인 워킹맘의 모닝 루틴 | 매일 꾸준히 공부하고 독서하는 원동력🔥 | 작은 성취, 큰 기쁨✨| 경제신문공부, 독서, 기록의 향연",
-          "channel": "이지라이프 EJ Life",
-          "publishedAt": "2026-06-06T07:38:20Z",
-          "duration": "PT21M11S"
+          "videoId": "xy6_tKB4kYU",
+          "title": "vlog | 혼자 보내는 하루🧘🏼‍♀️🤍 | 필라테스 강사 일상 | 카페가고 출근하고 작은 소품샵 | 동네에서 보내는 소소한 하루 ☕️ | 데일리백👜• 운동복👚",
+          "channel": "유태하태하 taeha-taeha",
+          "publishedAt": "2026-10-27T02:50:15Z",
+          "duration": "PT5M41S"
         }
       ]
     },
@@ -1211,18 +1211,18 @@
           "duration": "PT12M28S"
         },
         {
-          "videoId": "E9-CZ-A0f_U",
-          "title": "(감정 쓰레기통🤫) 감정일기 쓰는 법, 감정일기는 왜 쓸까?",
-          "channel": "도리dolee",
-          "publishedAt": "2023-02-25T00:45:01Z",
-          "duration": "PT15M37S"
-        },
-        {
           "videoId": "KpTl1DrcHcU",
           "title": "인생을 살리는, 감정을 다스리는 감정일기 쓰는 법. 양식, 예시, 효과까지!",
           "channel": "나살이 - 나답게 살아가는 이야기 ",
           "publishedAt": "2021-05-24T08:13:56Z",
           "duration": "PT10M55S"
+        },
+        {
+          "videoId": "E9-CZ-A0f_U",
+          "title": "(감정 쓰레기통🤫) 감정일기 쓰는 법, 감정일기는 왜 쓸까?",
+          "channel": "도리dolee",
+          "publishedAt": "2023-02-25T00:45:01Z",
+          "duration": "PT15M37S"
         },
         {
           "videoId": "ZrF703ci4QA",
@@ -1344,13 +1344,6 @@
           "duration": "PT51M55S"
         },
         {
-          "videoId": "7o7doLurSik",
-          "title": "마음이 지친 당신을 위한 위로곡 모음 | 《 나를 안아주는 노래》Comfort Songs for a Tired Heart | Melodies That Hold Me",
-          "channel": "트롯콜미 ",
-          "publishedAt": "2025-08-08T10:35:20Z",
-          "duration": "PT17M59S"
-        },
-        {
           "videoId": "m7GOmncIU5A",
           "title": "지친 마음을 달래주는 음악 🎵 1시간 힐링음악, 스트레스해소음악, 마음이 편안해지는 음악, 위로음악",
           "channel": "힐링트리뮤직 Healing Tree Music & Sounds",
@@ -1358,11 +1351,11 @@
           "duration": "PT1H3M22S"
         },
         {
-          "videoId": "QTKLdXuUeBA",
-          "title": "\"괜찮아,넌 잘하고 있어!\" 지친마음을 위로하는 힐링수면 음악",
-          "channel": "Music Drawing",
-          "publishedAt": "2021-01-11T10:30:04Z",
-          "duration": "PT8H20M25S"
+          "videoId": "7o7doLurSik",
+          "title": "마음이 지친 당신을 위한 위로곡 모음 | 《 나를 안아주는 노래》Comfort Songs for a Tired Heart | Melodies That Hold Me",
+          "channel": "트롯콜미 ",
+          "publishedAt": "2025-08-08T10:35:20Z",
+          "duration": "PT17M59S"
         },
         {
           "videoId": "4e1YnHauXCU",
@@ -1372,25 +1365,18 @@
           "duration": "PT25M57S"
         },
         {
+          "videoId": "QTKLdXuUeBA",
+          "title": "\"괜찮아,넌 잘하고 있어!\" 지친마음을 위로하는 힐링수면 음악",
+          "channel": "Music Drawing",
+          "publishedAt": "2021-01-11T10:30:04Z",
+          "duration": "PT8H20M25S"
+        },
+        {
           "videoId": "NLaArAZDJPY",
           "title": "[#again_playlist] 마음을 따뜻하게 위로해주는 발라드 14곡 | KBS 방송",
           "channel": "Again 가요톱10 : KBS KPOP Classic",
           "publishedAt": "2024-12-12T12:00:06Z",
           "duration": "PT58M20S"
-        },
-        {
-          "videoId": "UT1f14KuXi0",
-          "title": "𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭 잠깐 멈춰요 따뜻한 노래와 위로가 있어요 :)ㅣ악뮤, 한로로, 잔나비 ...",
-          "channel": "아워니즈 ourneeds.",
-          "publishedAt": "2026-04-08T07:04:58Z",
-          "duration": "PT1H2M56S"
-        },
-        {
-          "videoId": "PBrPG1ZKKCM",
-          "title": "🎵 그냥 틀어놓기만 해도, 아무 일 없어도 마음이 좋은 음악",
-          "channel": "Mira Lush",
-          "publishedAt": "2025-05-14T13:25:00Z",
-          "duration": "PT7H23M53S"
         },
         {
           "videoId": "u55AkC7LW4w",
@@ -1400,6 +1386,20 @@
           "duration": "PT24M57S"
         },
         {
+          "videoId": "PBrPG1ZKKCM",
+          "title": "🎵 그냥 틀어놓기만 해도, 아무 일 없어도 마음이 좋은 음악",
+          "channel": "Mira Lush",
+          "publishedAt": "2025-05-14T13:25:00Z",
+          "duration": "PT7H23M53S"
+        },
+        {
+          "videoId": "UT1f14KuXi0",
+          "title": "𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭 잠깐 멈춰요 따뜻한 노래와 위로가 있어요 :)ㅣ악뮤, 한로로, 잔나비 ...",
+          "channel": "아워니즈 ourneeds.",
+          "publishedAt": "2026-04-08T07:04:58Z",
+          "duration": "PT1H2M56S"
+        },
+        {
           "videoId": "xJk0gbr1bTI",
           "title": "☂ 언제나 나를 위로해 준 음악들 1/흔히 듣기 어려운 클래식 명곡 포함 11곡/ These music that comforted me /fine relaxtion /좋은 휴식",
           "channel": "purifymusic",
@@ -1407,11 +1407,18 @@
           "duration": "PT44M33S"
         },
         {
-          "videoId": "67cpaoHup28",
-          "title": "[중간광고없음] 지치고, 힘든날 마음에 위로를 주는 따뜻한 가요 피아노 10시간 모음💗10Hours of Relaxing Piano(공부, 집중, 일, 힐링, 매장, 카페음악)",
-          "channel": "몽렉싱피아노 MONGLAXING PIANO",
-          "publishedAt": "2024-06-03T22:00:02Z",
-          "duration": "PT10H33M"
+          "videoId": "c-lFkvuDX8E",
+          "title": "영혼의 울림 - 힘이 되는 노래 [한국어 자막/가사/해석]  듣자마자 힐링되는 노래 4곡 | Movie OST & Beautiful song Lyrics",
+          "channel": "Cool Music 쿨뮤직",
+          "publishedAt": "2020-11-27T22:25:58Z",
+          "duration": "PT16M39S"
+        },
+        {
+          "videoId": "tlHzh3qPkag",
+          "title": "[𝒑𝒍𝒂𝒚𝒍𝒊𝒔𝒕] 위로가 필요한 당신에게",
+          "channel": "disizluv",
+          "publishedAt": "2025-09-08T17:04:29Z",
+          "duration": "PT25M45S"
         },
         {
           "videoId": "1PsImQcMJx8",
@@ -1442,20 +1449,6 @@
           "duration": "PT10H3M47S"
         },
         {
-          "videoId": "tlHzh3qPkag",
-          "title": "[𝒑𝒍𝒂𝒚𝒍𝒊𝒔𝒕] 위로가 필요한 당신에게",
-          "channel": "disizluv",
-          "publishedAt": "2025-09-08T17:04:29Z",
-          "duration": "PT25M45S"
-        },
-        {
-          "videoId": "ZQWrleq-NhQ",
-          "title": "마음이 편안해지는 힐링음악☁숲 속 휴식음악,모닥불 소리,스트레스 해소음악,명상음악 - \"With Coffee\"",
-          "channel": "뮤직 메이트 Music Mate",
-          "publishedAt": "2021-01-03T06:00:19Z",
-          "duration": "PT3H16M2S"
-        },
-        {
           "videoId": "DRN7ICXVTLE",
           "title": "《𝐂𝐂𝐌 모음집》지치고 힘들 때 위로가 되는 찬양 12곡ㅣ호연하다",
           "channel": "호연하다",
@@ -1463,11 +1456,18 @@
           "duration": "PT1H3M52S"
         },
         {
-          "videoId": "sI--6gzGQJE",
-          "title": "☕ 지친 하루, 마음을 따뜻하게 위로하는 카페 음악 12곡 | 당신에게 건네는 위로 SEASON 06 | 감성 발라드",
-          "channel": "Free Music Cafe",
-          "publishedAt": "2026-12-14T01:00:28Z",
-          "duration": "PT49M33S"
+          "videoId": "yAlkj7y7kD4",
+          "title": "♥️최유리 노래모음ㅣ유난히 힘든 오늘이라면, 잠시 쉬어가기ㅣChoi Yu Ree  Playlist",
+          "channel": "마드모아젤",
+          "publishedAt": "2024-04-29T04:36:39Z",
+          "duration": "PT28M47S"
+        },
+        {
+          "videoId": "JYPIDIQSvb8",
+          "title": "위로가 필요한 밤, 따스하게 안아줄 재즈 | Comfort Jazz ㅣNo AIㅣRelaxing Background Music",
+          "channel": "WRG 우리가 듣고 싶어서 연주한 playlist",
+          "publishedAt": "2023-06-06T05:43:46Z",
+          "duration": "PT1H11S"
         }
       ]
     },
@@ -1476,6 +1476,20 @@
       "parent": "sadness",
       "label": "외로움",
       "videos": [
+        {
+          "videoId": "3TKsu_pf7eI",
+          "title": "🌙 조용히 마음이 풀리는 시간 ㅣ새벽에 듣는 라디오 감성 음악🎵 Music by 새담결",
+          "channel": "새담결",
+          "publishedAt": "2026-02-09T07:16:39Z",
+          "duration": "PT1H5M59S"
+        },
+        {
+          "videoId": "O78hwM7SNJo",
+          "title": "[Playlist] 새벽 2시 라디오에서 이 노래가 나왔으면 좋겠어",
+          "channel": "덧칠The Chill",
+          "publishedAt": "2021-05-14T15:00:16Z",
+          "duration": "PT43M32S"
+        },
         {
           "videoId": "sWl0wKqMZl4",
           "title": "잔잔한 하루를 담은 플레이리스트 ☕ 편의점 새벽부터 이불 속 라디오까지 (감성 BGM)",
@@ -1526,13 +1540,6 @@
           "duration": "PT3H9M25S"
         },
         {
-          "videoId": "_d1nLdojUXU",
-          "title": "🎆 도심속 카페 야경 | 밤에 듣기 좋은노래 | 잔잔한 팝 발라드 Best 🎁 | Chill Pop for a Relaxing Mood | 그냥 틀어 놓으세요",
-          "channel": "Soul Cafe",
-          "publishedAt": "2025-04-11T09:00:52Z",
-          "duration": "PT1H7M16S"
-        },
-        {
           "videoId": "rub7vg6YG7k",
           "title": "포근한 이불 속, 우리가 사랑한 클래식 Top 50 | 익숙하고 잔잔한 클래식 플레이리스트",
           "channel": "hello, sunset",
@@ -1540,11 +1547,18 @@
           "duration": "PT3H35M51S"
         },
         {
-          "videoId": "dj6F6Uscwf4",
-          "title": "Playlist 🌙 새벽에 혼자 듣는 감성 발라드 | 비 오는 밤 잔잔한 노래 모음",
-          "channel": "퇴근길플리",
-          "publishedAt": "2026-09-11T06:36:21Z",
-          "duration": "PT1H21M13S"
+          "videoId": "_d1nLdojUXU",
+          "title": "🎆 도심속 카페 야경 | 밤에 듣기 좋은노래 | 잔잔한 팝 발라드 Best 🎁 | Chill Pop for a Relaxing Mood | 그냥 틀어 놓으세요",
+          "channel": "Soul Cafe",
+          "publishedAt": "2025-04-11T09:00:52Z",
+          "duration": "PT1H7M16S"
+        },
+        {
+          "videoId": "Yd2v8rvtqwQ",
+          "title": "[𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭] 새벽 2시, 라디오에서 처음 듣는 노래가 흘러나왔다 📻 | 90년대 감성 발라드 플레이리스트",
+          "channel": "늦가을 편지",
+          "publishedAt": "2026-10-16T12:00:32Z",
+          "duration": "PT1H41M"
         },
         {
           "videoId": "I3sR8VUHSis",
@@ -1554,18 +1568,18 @@
           "duration": "PT2H25M8S"
         },
         {
+          "videoId": "dj6F6Uscwf4",
+          "title": "Playlist 🌙 새벽에 혼자 듣는 감성 발라드 | 비 오는 밤 잔잔한 노래 모음",
+          "channel": "퇴근길플리",
+          "publishedAt": "2026-09-11T06:36:21Z",
+          "duration": "PT1H21M13S"
+        },
+        {
           "videoId": "sO7JRMIpd7A",
           "title": "잠이 안 오는 새벽에 그냥 틀어두는 노래 | 잔잔한 47곡 · 2시간",
           "channel": "새벽플리",
           "publishedAt": "2026-10-28T00:51:57Z",
           "duration": "PT2H1M36S"
-        },
-        {
-          "videoId": "p2fxv3PAtLU",
-          "title": "10시간 잔잔한 수면음악 🎵 스트레스 해소음악, 잠잘때 듣는 음악, 불면증치료음악, 수면유도음악 (My Dream)",
-          "channel": "힐링트리뮤직 Healing Tree Music & Sounds",
-          "publishedAt": "2019-09-19T12:00:10Z",
-          "duration": "PT10H2M3S"
         },
         {
           "videoId": "gZqkSSqBa-8",
@@ -1582,6 +1596,13 @@
           "duration": "PT1H56M24S"
         },
         {
+          "videoId": "p2fxv3PAtLU",
+          "title": "10시간 잔잔한 수면음악 🎵 스트레스 해소음악, 잠잘때 듣는 음악, 불면증치료음악, 수면유도음악 (My Dream)",
+          "channel": "힐링트리뮤직 Healing Tree Music & Sounds",
+          "publishedAt": "2019-09-19T12:00:10Z",
+          "duration": "PT10H2M3S"
+        },
+        {
           "videoId": "kVJJAfnGzQ4",
           "title": "🌧️​비 오는 날 듣기 좋은 잔잔한 카페 음악 ☕ 빗소리와 어울리는 감성 힐링 playlist #52 ☔ Rainy Day Cafe Music",
           "channel": "오늘의 멜로디 Today's Melody",
@@ -1594,27 +1615,6 @@
           "channel": "유니크 바이브",
           "publishedAt": "2019-11-12T23:13:47Z",
           "duration": "PT29M2S"
-        },
-        {
-          "videoId": "XeZZTVkEGu8",
-          "title": "[PLAYLIST] 🎧잔잔한 새벽 듣기좋은 감성힙합 플리",
-          "channel": "갬스터",
-          "publishedAt": "2026-05-15T10:01:00Z",
-          "duration": "PT2H9M48S"
-        },
-        {
-          "videoId": "xZbjgsE-Vlo",
-          "title": "잠이 솔솔.. 10분 안에 잠드는 꿀잠 수면 재즈 (중간광고 없음) | Sleep Jazz ㅣNo AI",
-          "channel": "WRG 우리가 듣고 싶어서 연주한 playlist",
-          "publishedAt": "2023-03-01T13:40:02Z",
-          "duration": "PT1H4M50S"
-        },
-        {
-          "videoId": "hOJ76cZEt08",
-          "title": "[ 𝐍𝐈𝐆𝐇𝐓 𝐉𝐀𝐙𝐙 ] 저녁에 듣기 좋은 잔잔한 재즈플레이리스트🌃 l Romantic Jazz, Relaxing Jazz Piano Music for Good Mood🌠",
-          "channel": "MONKEY BGM",
-          "publishedAt": "2022-09-04T23:15:01Z",
-          "duration": "PT6H44M3S"
         }
       ]
     },
@@ -1645,18 +1645,18 @@
           "duration": "PT22M"
         },
         {
-          "videoId": "iUdipoAbsf8",
-          "title": "[심리 교육] 애도 상담의 이해: 상실의 아픔을 치유로 바꾸는 여정",
-          "channel": "숨쉼상담센터",
-          "publishedAt": "2026-02-05T15:57:44Z",
-          "duration": "PT6M58S"
-        },
-        {
           "videoId": "_RFqz4Rrdu0",
           "title": "애도에는 정해진 순서가 있을까? 상실 뒤 마음을 다시 보는 심리학",
           "channel": "뇌가소성",
           "publishedAt": "2026-10-01T08:00:10Z",
           "duration": "PT33M12S"
+        },
+        {
+          "videoId": "iUdipoAbsf8",
+          "title": "[심리 교육] 애도 상담의 이해: 상실의 아픔을 치유로 바꾸는 여정",
+          "channel": "숨쉼상담센터",
+          "publishedAt": "2026-02-05T15:57:44Z",
+          "duration": "PT6M58S"
         },
         {
           "videoId": "gniQCZBzhw0",
@@ -1729,25 +1729,11 @@
           "duration": "PT31M13S"
         },
         {
-          "videoId": "c5zFiez3d-o",
-          "title": "𝒑𝒍𝒂𝒚𝒍𝒊𝒔𝒕. 명장면이 자동 재생되는 K-드라마 속 OST 모음📁  l 비긴어게인 코리아 l 비긴어게인3 | JTBC 190906 방송 외",
-          "channel": "DJ티비씨",
-          "publishedAt": "2024-08-17T08:00:23Z",
-          "duration": "PT33M33S"
-        },
-        {
-          "videoId": "Odok80rhavI",
-          "title": "건강하게 이별하는 법, 정신과의사가 알려주는 연애 멘탈 관리법 #3 | 김지용 정신의학전문의",
-          "channel": "마인드그라운드 Mind Ground",
-          "publishedAt": "2022-03-23T06:21:33Z",
-          "duration": "PT10M56S"
-        },
-        {
-          "videoId": "h5iaYtMdKMQ",
-          "title": "미련없이 보내주고 불안없이 기다리고 싶은 사람들에게 - 김창옥 [정기강연 ep.313]",
-          "channel": "김창옥TV",
-          "publishedAt": "2025-02-27T12:00:59Z",
-          "duration": "PT23M24S"
+          "videoId": "1Me-3a_saq0",
+          "title": "빗소리 속에 흘려보내는 마음｜조용한 위로의 노래 (가사)",
+          "channel": "Ym82",
+          "publishedAt": "2026-04-24T09:25:00Z",
+          "duration": "PT3M46S"
         },
         {
           "videoId": "afSgEv0hJFU",
@@ -1757,11 +1743,25 @@
           "duration": "PT16M47S"
         },
         {
-          "videoId": "TLXEi7n6hKg",
-          "title": "이별 후 매달렸다면, 이렇게 재회 하세요!｜질척거림을 재회 기회로 바꾸는 5단계 수습법 #러브커넥트 #연애심리치유 #유지연",
-          "channel": "러브커넥트 유지연",
-          "publishedAt": "2025-12-10T10:15:08Z",
-          "duration": "PT17M25S"
+          "videoId": "Odok80rhavI",
+          "title": "건강하게 이별하는 법, 정신과의사가 알려주는 연애 멘탈 관리법 #3 | 김지용 정신의학전문의",
+          "channel": "마인드그라운드 Mind Ground",
+          "publishedAt": "2022-03-23T06:21:33Z",
+          "duration": "PT10M56S"
+        },
+        {
+          "videoId": "PyMVf4eCMZM",
+          "title": "지금 헤어지고 싶은 사람이나 일이 있다면 - 김창옥 [정기강연 ep.91]",
+          "channel": "김창옥TV",
+          "publishedAt": "2022-03-09T12:00:13Z",
+          "duration": "PT15M7S"
+        },
+        {
+          "videoId": "aiEvFEQpaGc",
+          "title": "내가 8년 장기연애 이후 이별을 극복한 방법",
+          "channel": "채민피디",
+          "publishedAt": "2025-03-17T09:00:05Z",
+          "duration": "PT13M54S"
         }
       ]
     },
@@ -1792,20 +1792,6 @@
           "duration": "PT6H3M6S"
         },
         {
-          "videoId": "WXLzNZjaBcE",
-          "title": "[가이드명상] 본성에 마음을 쉬는 명상",
-          "channel": "용수스님의렛고명상",
-          "publishedAt": "2021-05-03T06:35:22Z",
-          "duration": "PT27M59S"
-        },
-        {
-          "videoId": "5UhNTS9c1N4",
-          "title": "EP01몸과 마음이 쉬는 명상의 시간",
-          "channel": "멋진박시현",
-          "publishedAt": "2020-11-12T20:17:04Z",
-          "duration": "PT7M11S"
-        },
-        {
           "videoId": "5IG7V89Bnlc",
           "title": "저녁명상 15분 | 하루 종일 긴장했을 때 몸과 마음이 풀리고 마음이 편안해지는 명상 | 어렵지 않은 명상",
           "channel": "숨쉬는고래 Breathingwhale",
@@ -1813,11 +1799,11 @@
           "duration": "PT15M10S"
         },
         {
-          "videoId": "SEt1hDVEY6s",
-          "title": "내면의 평온을 회복하는 셀프명상 가이드 ㅣ 몸과 마음이 쉬는 시간",
-          "channel": "명상하는그녀_내안의별",
-          "publishedAt": "2021-11-14T14:24:24Z",
-          "duration": "PT15M1S"
+          "videoId": "WXLzNZjaBcE",
+          "title": "[가이드명상] 본성에 마음을 쉬는 명상",
+          "channel": "용수스님의렛고명상",
+          "publishedAt": "2021-05-03T06:35:22Z",
+          "duration": "PT27M59S"
         },
         {
           "videoId": "mWASFFB8YFY",
@@ -1825,6 +1811,13 @@
           "channel": "힐링트리뮤직 Healing Tree Music & Sounds",
           "publishedAt": "2021-08-12T13:30:05Z",
           "duration": "PT10H8M47S"
+        },
+        {
+          "videoId": "2me4-hVJEWA",
+          "title": "복잡하고 지친 마음이 온전히 쉬는 마음휴식 명상가이드 ㅣ 스트레스 비우고 고요한 지금에 머물기ㅣ 이완의 시간",
+          "channel": "명상하는그녀_내안의별",
+          "publishedAt": "2020-12-01T15:06:53Z",
+          "duration": "PT14M59S"
         },
         {
           "videoId": "zk1uyqsXe40",
@@ -1841,32 +1834,25 @@
           "duration": "PT29M58S"
         },
         {
-          "videoId": "YaJiLIF25H0",
-          "title": "스트레스 뇌파 30% 감소, 면역력 증진 치유 명상음악 (Music Therapy) 피아노 ▶벚꽃음악 - Korea Meditation MUSIC",
-          "channel": "귓전명상 채환TV Healing Meditation ChaeHwanTV",
-          "publishedAt": "2020-04-05T13:30:11Z",
-          "duration": "PT3H19M6S"
-        },
-        {
-          "videoId": "Lz7PkO5ns0U",
-          "title": "에너지 충전 명상 🌿 지친 몸과 마음을 쉬게 하는 피로 회복 긍정 확언",
-          "channel": "AI Vibe Studio",
-          "publishedAt": "2026-12-04T05:04:31Z",
-          "duration": "PT4M5S"
-        },
-        {
-          "videoId": "Sf07_ZcuO2U",
-          "title": "편안한 몸과 마음을 위한 쉼 명상",
-          "channel": "Joy book cafe",
-          "publishedAt": "2021-02-20T23:01:13Z",
-          "duration": "PT38M8S"
-        },
-        {
-          "videoId": "9-kz0SbOiiI",
-          "title": "몸과 마음이 치유되는 효과🌿잔잔한 명상음악+물소리 | 3시간, 힐링음악, 명상음악, 마사지음악 | Relaxing Music, Healing Music",
+          "videoId": "JN9JO33NQOI",
+          "title": "머리를 쉬게 해요🌿평화로운 숲 속 치유명상음악 | 3시간, 힐링음악, 명상음악 | Relaxing Music, Healing Music",
           "channel": "살구사운드 SalguSound",
-          "publishedAt": "2025-12-01T22:45:00Z",
-          "duration": "PT3H25M17S"
+          "publishedAt": "2026-09-14T23:15:10Z",
+          "duration": "PT3H12M32S"
+        },
+        {
+          "videoId": "MmWwXbUM9uY",
+          "title": "초보자를 위한 기본 호흡명상 │ 숨결 따라가기 │유나명상연구소",
+          "channel": "정목스님의 유나방송",
+          "publishedAt": "2023-10-09T01:30:10Z",
+          "duration": "PT19M22S"
+        },
+        {
+          "videoId": "DVkU4dgzPWo",
+          "title": "머리를 쉬게 하는 [중심회복명상] | 꼬리 무는 생각을 끊고 깊은 평온으로",
+          "channel": "오투힐 웰니스 ",
+          "publishedAt": "2026-11-27T02:03:50Z",
+          "duration": "PT21M4S"
         },
         {
           "videoId": "-1oZV9xTvw0",
@@ -1897,6 +1883,20 @@
           "duration": "PT13M15S"
         },
         {
+          "videoId": "CW0kMDt2GPY",
+          "title": "무기력과 번아웃을 극복하는 4단계 | 이것만 따라하세요",
+          "channel": "멘탈탄탄 | 정신과의사의 멘탈 관리 채널 ",
+          "publishedAt": "2024-08-26T10:00:08Z",
+          "duration": "PT9M3S"
+        },
+        {
+          "videoId": "lBXN2WFksbk",
+          "title": "번아웃 증상부터 해결법까지! 번아웃 방치할 경우 → 다양한 정신 질환으로 이어진다?! #프리한닥터W EP.24 | tvN STORY 211006 방송",
+          "channel": "tvN STORY 티비엔 스토리",
+          "publishedAt": "2022-08-03T06:17:13Z",
+          "duration": "PT4M48S"
+        },
+        {
           "videoId": "8r91O3LgDYE",
           "title": "\"이런 사람이 번아웃 잘 와요\" 진짜 회복이 필요한 사람들에게 (with 유보라)",
           "channel": "요즘사",
@@ -1904,11 +1904,11 @@
           "duration": "PT1H8M3S"
         },
         {
-          "videoId": "CW0kMDt2GPY",
-          "title": "무기력과 번아웃을 극복하는 4단계 | 이것만 따라하세요",
-          "channel": "멘탈탄탄 | 정신과의사의 멘탈 관리 채널 ",
-          "publishedAt": "2024-08-26T10:00:08Z",
-          "duration": "PT9M3S"
+          "videoId": "ItWlC60JhRA",
+          "title": "칼퇴해도 번아웃에 빠질 수 있는 이유 | 직장에서 힘들다고 느끼신 분들 꼭 보세요!",
+          "channel": "닥터프렌즈",
+          "publishedAt": "2023-07-27T12:00:14Z",
+          "duration": "PT13M36S"
         }
       ]
     },
@@ -1932,13 +1932,6 @@
           "duration": "PT10H2M3S"
         },
         {
-          "videoId": "NSNY8qDUKqw",
-          "title": "🧠💤 최상의 숙면을 경험하세요. 깸 없는 깊은 잠을 돕는 수면단계별 뇌파 동조화 수면 사운드 - 90분 수면사이클 버전 & 기상알람 2회 (연구 논문 기반)",
-          "channel": "브레이너 제이의 숙면 여행",
-          "publishedAt": "2021-07-04T13:43:47Z",
-          "duration": "PT9H43M6S"
-        },
-        {
           "videoId": "axFQ190mQks",
           "title": "과학적으로 입증된 3분 안에 잠드는 음악… 불면증 완화 (성공률 96%) 🎵잠이 오지 않는 친구들에게 꼭 들려주세요 - 명상음악, 힐링음악, 수면음악",
           "channel": "Yunchan Lim - 수면 음악 프로듀서",
@@ -1946,11 +1939,32 @@
           "duration": "PT3H25S"
         },
         {
+          "videoId": "NSNY8qDUKqw",
+          "title": "🧠💤 최상의 숙면을 경험하세요. 깸 없는 깊은 잠을 돕는 수면단계별 뇌파 동조화 수면 사운드 - 90분 수면사이클 버전 & 기상알람 2회 (연구 논문 기반)",
+          "channel": "브레이너 제이의 숙면 여행",
+          "publishedAt": "2021-07-04T13:43:47Z",
+          "duration": "PT9H43M6S"
+        },
+        {
           "videoId": "l6fK13qvgLs",
           "title": "🌙들으면 스르르 눈이 감겨지는 수면유도음악 -5분후 화면 꺼짐 -잠 잘때 듣기 좋은 음악",
           "channel": "Healing & Silent  ",
           "publishedAt": "2026-11-16T13:12:25Z",
           "duration": "PT9H27M26S"
+        },
+        {
+          "videoId": "kuwTonXLA-I",
+          "title": "수면과학 연구소의 숙면 유도 음악 (60분) Sleep Science Lab – Deep Sleep...",
+          "channel": "수면과학연구소 Sleep Science Lab - Topic",
+          "publishedAt": "2026-08-19T03:04:36Z",
+          "duration": "PT1H17S"
+        },
+        {
+          "videoId": "ri10d9TXXGE",
+          "title": "눈 뜨면 아침인 숲속 평온한 빗소리 | 🌲 깊은 수면을 위한 평온한 백색소음 (Rain Sounds for Sleeping)",
+          "channel": "Cozy Rain on Leaves",
+          "publishedAt": "2026-07-15T12:00:33Z",
+          "duration": "PT3H30M2S"
         },
         {
           "videoId": "iHCCwk3CV70",
@@ -1974,11 +1988,11 @@
           "duration": "PT7H"
         },
         {
-          "videoId": "LysA1OKA5Tk",
-          "title": "아침이 달라지는 효과적인 수면법! 5시간 파워 숙면 뇌파소리!할 일이 많은 날 고효율 5시간 숙면!",
-          "channel": "Relaxing & Sleepping",
-          "publishedAt": "2021-08-12T11:15:52Z",
-          "duration": "PT4H51M13S"
+          "videoId": "SXlB94j89N4",
+          "title": "​🌙 불면증 완화 · 깊은 잠을 부르는 수면유도음악 | 밤새 틀어두는 꿀잠 사운드 | Sleep Music ",
+          "channel": "별밤수면음악",
+          "publishedAt": "2026-12-03T13:00:04Z",
+          "duration": "PT4H7M59S"
         },
         {
           "videoId": "JDIZU1huFts",
@@ -1995,32 +2009,18 @@
           "duration": "PT3H1M51S"
         },
         {
-          "videoId": "kuwTonXLA-I",
-          "title": "수면과학 연구소의 숙면 유도 음악 (60분) Sleep Science Lab – Deep Sleep...",
-          "channel": "수면과학연구소 Sleep Science Lab - Topic",
-          "publishedAt": "2026-08-19T03:04:36Z",
-          "duration": "PT1H17S"
-        },
-        {
-          "videoId": "SXlB94j89N4",
-          "title": "​🌙 불면증 완화 · 깊은 잠을 부르는 수면유도음악 | 밤새 틀어두는 꿀잠 사운드 | Sleep Music ",
-          "channel": "별밤수면음악",
-          "publishedAt": "2026-12-03T13:00:04Z",
-          "duration": "PT4H7M59S"
-        },
-        {
-          "videoId": "Bb0d96fC7bc",
-          "title": "🌟불면증에 효과적인 뇌파소리 | 숙면델타파 2.0hz '회복수면' + 장작불소리 | 2.0hz EEG + Calm Fire Sound",
-          "channel": "잠박사N 자연소리 JAMBAKSA Nature",
-          "publishedAt": "2020-11-03T06:16:55Z",
-          "duration": "PT9H11S"
-        },
-        {
           "videoId": "8uFks3F7LmY",
           "title": "듣자마자 떡실신하는 수면유도음악 (+빗소리)",
           "channel": "디노랩 by. Dino.S",
           "publishedAt": "2021-05-11T13:33:43Z",
           "duration": "PT40M3S"
+        },
+        {
+          "videoId": "LysA1OKA5Tk",
+          "title": "아침이 달라지는 효과적인 수면법! 5시간 파워 숙면 뇌파소리!할 일이 많은 날 고효율 5시간 숙면!",
+          "channel": "Relaxing & Sleepping",
+          "publishedAt": "2021-08-12T11:15:52Z",
+          "duration": "PT4H51M13S"
         },
         {
           "videoId": "lQ0fS2meTYQ",
@@ -2030,32 +2030,32 @@
           "duration": "PT10H37S"
         },
         {
-          "videoId": "753aiQRDW8Q",
-          "title": "[저녁 스트레칭 특집] 뭉친 근육을 풀어 숙면을 도와주는 20분 스트레칭",
-          "channel": "모스틱 자세연구소",
-          "publishedAt": "2024-03-02T22:00:03Z",
-          "duration": "PT19M28S"
+          "videoId": "Bb0d96fC7bc",
+          "title": "🌟불면증에 효과적인 뇌파소리 | 숙면델타파 2.0hz '회복수면' + 장작불소리 | 2.0hz EEG + Calm Fire Sound",
+          "channel": "잠박사N 자연소리 JAMBAKSA Nature",
+          "publishedAt": "2020-11-03T06:16:55Z",
+          "duration": "PT9H11S"
         },
         {
-          "videoId": "8VtkpMGw0hw",
-          "title": "자기전 숙면을 도와주는 10분 스트레칭 ㅣ저녁, 운동 전후 스트레칭 ㅣ 심으뜸ㅣ10 min bedtime stretch",
-          "channel": "힙으뜸",
-          "publishedAt": "2018-03-15T04:38:51Z",
-          "duration": "PT9M31S"
+          "videoId": "qOwxf0IAk_E",
+          "title": "가장 편안하고 깊은 잠에 빠지게 만드는 부드러운 빗소리 ASMR | 수면유도 백색소음",
+          "channel": "Cozy Rainy Days ASMR",
+          "publishedAt": "2026-07-19T12:00:29Z",
+          "duration": "PT6H1S"
         },
         {
-          "videoId": "H_4mTwkwHdQ",
-          "title": "꿀잠 보장! 숙면을 도와주는 자기 전 필수 스트레칭",
-          "channel": "건강의학전문채널 하이닥",
-          "publishedAt": "2021-06-24T08:00:04Z",
-          "duration": "PT8M34S"
+          "videoId": "YWT8wIFlbVk",
+          "title": "5분만 들으면 바로 깊은 잠에 들어갑니다 | 잠들때 듣는 음악 | 잠오는 음악 | 수면 유도 음악 | 수면음악",
+          "channel": "Free Music",
+          "publishedAt": "2021-01-12T11:08:27Z",
+          "duration": "PT2H4M6S"
         },
         {
-          "videoId": "Lm8T2aosr2Y",
-          "title": "🧘‍♀️ 전신 근육을 깊게 다 풀어주는 전신 스트레칭 - 운동 후 쿨다운 17분 스트레칭",
-          "channel": "빅씨스 Bigsis",
-          "publishedAt": "2026-08-10T09:36:03Z",
-          "duration": "PT18M22S"
+          "videoId": "z2y7IqEPWco",
+          "title": "중간광고❌| 🌿잔잔한 힐링 피아노 BEST | Best Classical Music for Relaxing | 집중, 휴식, 수면유도 배경음악",
+          "channel": "퓨얼리 피아노 클래식 𝚋𝚐𝚖",
+          "publishedAt": "2026-08-07T10:59:30Z",
+          "duration": "PT3H3M54S"
         }
       ]
     },
@@ -2093,13 +2093,6 @@
           "duration": "PT34M22S"
         },
         {
-          "videoId": "vho0_fiZU6I",
-          "title": "(ep.20) 12평 원룸 침실 꾸미고 장어덮밥 만들어 먹는 소소한 일상",
-          "channel": "로밍 모노 Roaming Mono",
-          "publishedAt": "2026-07-05T10:28:17Z",
-          "duration": "PT11M10S"
-        },
-        {
           "videoId": "Eho2eY3dxQk",
           "title": "집밥으로 여름나는 소소한 일본 일상 VLOG🌻 | 수제버거, 가라아게, 통밀소면, 식품 전문점 장보고 해바라기밭 구경",
           "channel": "메이시 meisi",
@@ -2107,11 +2100,25 @@
           "duration": "PT11M32S"
         },
         {
+          "videoId": "vho0_fiZU6I",
+          "title": "(ep.20) 12평 원룸 침실 꾸미고 장어덮밥 만들어 먹는 소소한 일상",
+          "channel": "로밍 모노 Roaming Mono",
+          "publishedAt": "2026-07-05T10:28:17Z",
+          "duration": "PT11M10S"
+        },
+        {
           "videoId": "wHmjixHR1IA",
           "title": "[VLOG]직장인 브이로그 | 중소기업 공공사업부 사원의 소소한 하루",
           "channel": "휴지마리",
           "publishedAt": "2026-09-11T08:48:09Z",
           "duration": "PT5M1S"
+        },
+        {
+          "videoId": "0s72WAUZViY",
+          "title": "[SKZ VLOG] HAN : 소소한 일상로그",
+          "channel": "Stray Kids",
+          "publishedAt": "2021-09-11T10:59:59Z",
+          "duration": "PT16M52S"
         },
         {
           "videoId": "7M4BdmReorY",
@@ -2140,6 +2147,13 @@
           "channel": "정목스님의 유나방송",
           "publishedAt": "2026-04-22T01:00:24Z",
           "duration": "PT43M"
+        },
+        {
+          "videoId": "cAWS2znJC1o",
+          "title": "다시 시작하기 좋은 33분 요가 | 전신을 고르게 쓰는 루틴",
+          "channel": "에일린 mind yoga",
+          "publishedAt": "2026-01-19T11:01:12Z",
+          "duration": "PT34M7S"
         },
         {
           "videoId": "spiyjkaFSXw",
@@ -2189,20 +2203,6 @@
           "channel": "소리바구니 SoriBaguni ASMR",
           "publishedAt": "2025-10-09T12:30:11Z",
           "duration": "PT8H"
-        },
-        {
-          "videoId": "zCW-O6_LEz8",
-          "title": "👩‍🚀🔋 NASA 최첨단 수면실에서 6시간 회복 숙면하세요! 오래 잔 듯, 가득 충전되는 생체에너지 회복실 - NASA NAP의 밤잠 버전 [기상알람 1회]",
-          "channel": "브레이너 제이의 숙면 여행",
-          "publishedAt": "2021-11-09T13:59:35Z",
-          "duration": "PT6H22M8S"
-        },
-        {
-          "videoId": "fwPZhnMAoM0",
-          "title": "법륜스님에게 배우는 마음작용",
-          "channel": "법륜스님의 희망세상만들기",
-          "publishedAt": "2021-11-30T20:30:07Z",
-          "duration": "PT11M47S"
         }
       ]
     },
@@ -2226,13 +2226,6 @@
           "duration": "PT1H4M13S"
         },
         {
-          "videoId": "13_B5CUEaMM",
-          "title": "보고만 있어도 기분 좋아지는 쾌감 영상 !! 딱 맞는 컬러 유리구슬",
-          "channel": "버섯도리",
-          "publishedAt": "2024-03-19T07:00:01Z",
-          "duration": "PT12M3S"
-        },
-        {
           "videoId": "r0jtXc1Y-jE",
           "title": "😊 아침부터 기분 좋게 행복해지는 노래 모음 🎧 가볍게 흥얼거리는 기분 좋게 행복한 노래 모음",
           "channel": "행복",
@@ -2240,25 +2233,11 @@
           "duration": "PT1H56M22S"
         },
         {
-          "videoId": "w89Hqm1IG8M",
-          "title": "4k자연영상| 힐링영상 I 아름다운산영상풍경 | 보고만 있어도 행복한 | 떠나고 싶어지는 영상 | 풍경영상 | 그림같은풍경 | 당신을 위한 모든 힐링음악 Must Healing",
-          "channel": "Must Healing",
-          "publishedAt": "2023-07-21T15:00:54Z",
-          "duration": "PT3H14M39S"
-        },
-        {
-          "videoId": "4YgbDKEqsqQ",
-          "title": "Best 힐링 모래영상 모음집 #5. The Most Satisfying Kinetic Sand ASMR Collection.",
-          "channel": "SandLand 샌드랜드",
-          "publishedAt": "2022-01-03T09:00:02Z",
-          "duration": "PT8M25S"
-        },
-        {
-          "videoId": "r8kc41mx26s",
-          "title": "[스트레스해소] 볼수록 빠져드는 기분이 좋아지는 영상 #07",
-          "channel": "Oddly Satisfying Channel",
-          "publishedAt": "2020-04-07T18:10:55Z",
-          "duration": "PT5M4S"
+          "videoId": "13_B5CUEaMM",
+          "title": "보고만 있어도 기분 좋아지는 쾌감 영상 !! 딱 맞는 컬러 유리구슬",
+          "channel": "버섯도리",
+          "publishedAt": "2024-03-19T07:00:01Z",
+          "duration": "PT12M3S"
         },
         {
           "videoId": "4L5-HrywunU",
@@ -2268,18 +2247,32 @@
           "duration": "PT1H"
         },
         {
-          "videoId": "TnYTkEaJnmY",
-          "title": "[확언] 따라하기만 해도 기분이 좋아지는 아침 긍정 확언! / 중간 광고 없음 / 매일 반복하면 진동수가 높아져 돈과 운을 끌어당깁니다! / SODA's affirmations",
-          "channel": "소다의 힐링 보이스",
-          "publishedAt": "2023-02-19T20:45:00Z",
-          "duration": "PT58M15S"
+          "videoId": "w89Hqm1IG8M",
+          "title": "4k자연영상| 힐링영상 I 아름다운산영상풍경 | 보고만 있어도 행복한 | 떠나고 싶어지는 영상 | 풍경영상 | 그림같은풍경 | 당신을 위한 모든 힐링음악 Must Healing",
+          "channel": "Must Healing",
+          "publishedAt": "2023-07-21T15:00:54Z",
+          "duration": "PT3H14M39S"
         },
         {
-          "videoId": "eQ1YuJjL4ZA",
-          "title": "신나는 노래 모음 ☀️ |  기분 좋아지는 팝송 플레이리스트",
-          "channel": "SISO Wave",
-          "publishedAt": "2026-01-01T00:00:53Z",
-          "duration": "PT3H20M58S"
+          "videoId": "80EYwpdvMac",
+          "title": "[레전드] 웃고 삽시다! 듣고 있으면 웃음 + 감동이 있는 강연 | #재미있는 #세바시 #배움은 #덤",
+          "channel": "세바시 강연 Sebasi Talk",
+          "publishedAt": "2024-09-18T09:00:05Z",
+          "duration": "PT2H53M13S"
+        },
+        {
+          "videoId": "s1ArTXk9tS8",
+          "title": "𝘱𝘭𝘢𝘺𝘭𝘪𝘴𝘵 첫 곡 듣자마자 다 잘 될 것 같아🍀🤍 하루종일 틀어두기 좋은 요즘 핫한 노동요 모음",
+          "channel": "seroma room",
+          "publishedAt": "2026-02-10T01:01:11Z",
+          "duration": "PT8H20M3S"
+        },
+        {
+          "videoId": "d5gvWummEp4",
+          "title": "[삶에 지친 당신을 위한 명대사] 🍀살면서 넘어져도 괜찮아. 네 잘못 아니야. 알지? | 📺고화질2160p 권장",
+          "channel": "Nn의 상상은 영상이 된다",
+          "publishedAt": "2023-09-09T11:29:34Z",
+          "duration": "PT7M25S"
         },
         {
           "videoId": "RohZ89_w93o",
@@ -2289,11 +2282,25 @@
           "duration": "PT4M13S"
         },
         {
-          "videoId": "80EYwpdvMac",
-          "title": "[레전드] 웃고 삽시다! 듣고 있으면 웃음 + 감동이 있는 강연 | #재미있는 #세바시 #배움은 #덤",
-          "channel": "세바시 강연 Sebasi Talk",
-          "publishedAt": "2024-09-18T09:00:05Z",
-          "duration": "PT2H53M13S"
+          "videoId": "TnYTkEaJnmY",
+          "title": "[확언] 따라하기만 해도 기분이 좋아지는 아침 긍정 확언! / 중간 광고 없음 / 매일 반복하면 진동수가 높아져 돈과 운을 끌어당깁니다! / SODA's affirmations",
+          "channel": "소다의 힐링 보이스",
+          "publishedAt": "2023-02-19T20:45:00Z",
+          "duration": "PT58M15S"
+        },
+        {
+          "videoId": "4YgbDKEqsqQ",
+          "title": "Best 힐링 모래영상 모음집 #5. The Most Satisfying Kinetic Sand ASMR Collection.",
+          "channel": "SandLand 샌드랜드",
+          "publishedAt": "2022-01-03T09:00:02Z",
+          "duration": "PT8M25S"
+        },
+        {
+          "videoId": "Qhfz525cRTs",
+          "title": "뭘 해도 행복한 사람과 불만인 사람의 말버릇 | 박재연 리플러스 인간연구소 소장 #대화 #관계 #심리 | 세바시 인생질문 186회",
+          "channel": "세바시 인생질문",
+          "publishedAt": "2022-04-29T11:00:30Z",
+          "duration": "PT23M16S"
         },
         {
           "videoId": "WUld2LOUVrM",
@@ -2310,6 +2317,27 @@
           "duration": "PT1H7S"
         },
         {
+          "videoId": "NcYYfaNTtn8",
+          "title": "따라하는 즉시 기분이 나아지는 방법 | 인지행동치료",
+          "channel": "지식은 날리지 [Jisik is Knowledge]",
+          "publishedAt": "2023-09-30T09:05:13Z",
+          "duration": "PT9M41S"
+        },
+        {
+          "videoId": "HU1oAYTqjzM",
+          "title": "\"감정만 30년을 연구했다.\" 불안을 잠재우는 간단한 방법ㅣ지식인초대석 (김주환 교수 풀버전)",
+          "channel": "지식인사이드",
+          "publishedAt": "2025-03-30T01:00:23Z",
+          "duration": "PT1H9M40S"
+        },
+        {
+          "videoId": "OYveK8iYGbI",
+          "title": "화장할때 보기 좋은 다인이공 레전드 썰 모음집",
+          "channel": "다인이공",
+          "publishedAt": "2025-10-08T05:00:32Z",
+          "duration": "PT37M1S"
+        },
+        {
           "videoId": "kLNhz4b0ipo",
           "title": "내가 나에게 주는 선물5ㅣ21살의 역대급 셀프 생일 선물♡ 반가워 윤볼리 ( σ̴̶̷̤ .̫ σ̴̶̷̤ ) 🎁✨",
           "channel": "냔지 nyanji",
@@ -2322,34 +2350,6 @@
           "channel": "J의 취향",
           "publishedAt": "2026-12-12T14:27:23Z",
           "duration": "PT14M9S"
-        },
-        {
-          "videoId": "__xLFaKaceI",
-          "title": "나에게 주는 생일선물🎂 아이패드 프로 4세대 11인치 언박싱 애플펜슬 2세대 + 에어팟 프로 + 악세사리 (케이스, 파우치, 종이 질감 필름) | 유정 YU JEONG",
-          "channel": "유정 YUJEONG",
-          "publishedAt": "2021-02-20T03:18:47Z",
-          "duration": "PT8M32S"
-        },
-        {
-          "videoId": "T4jRMxcFvX0",
-          "title": "130만원짜리 최신 핸드폰을 나린이 생일 선물로 사온 뚜아?! 뚜아뚜지 놀러온 날 엄청난 일이 일어났어요!ㅣ토깽이네",
-          "channel": "토깽이네",
-          "publishedAt": "2025-08-08T23:00:34Z",
-          "duration": "PT10M11S"
-        },
-        {
-          "videoId": "lyg3DYkvr2c",
-          "title": "VLOG 나에게 주는 선물 🎁 직장인 브이로그",
-          "channel": "수줍은도디",
-          "publishedAt": "2017-04-22T02:32:22Z",
-          "duration": "PT24M45S"
-        },
-        {
-          "videoId": "hKTNzPfvjFQ",
-          "title": "마지막 20대 나에게 주는 선물🚙 2024 스포티지 하이브리드, 4주만에 출고, 차알못 후기, 출고 옵션, 신차패키지ㅣ새차 브이로그",
-          "channel": "진주 JINJU",
-          "publishedAt": "2024-01-01T10:38:56Z",
-          "duration": "PT25M4S"
         }
       ]
     },
@@ -2366,18 +2366,18 @@
           "duration": "PT7M48S"
         },
         {
-          "videoId": "WsLUZBddMHw",
-          "title": "기빨리지만 즐거운 대학 축제 vlog~♪..✨ | 최예나를 피해 도망친 이유💦 • 축제 부스 운영 • 돼지파티🐷",
-          "channel": "고구미",
-          "publishedAt": "2026-05-23T10:15:27Z",
-          "duration": "PT11M54S"
-        },
-        {
           "videoId": "RKjICn0bnd4",
           "title": "대학교 축제 Vlog | NCT WISH • 이영지 또 와 . . . ",
           "channel": "유은 yueun",
           "publishedAt": "2026-05-31T13:27:47Z",
           "duration": "PT18M37S"
+        },
+        {
+          "videoId": "WsLUZBddMHw",
+          "title": "기빨리지만 즐거운 대학 축제 vlog~♪..✨ | 최예나를 피해 도망친 이유💦 • 축제 부스 운영 • 돼지파티🐷",
+          "channel": "고구미",
+          "publishedAt": "2026-05-23T10:15:27Z",
+          "duration": "PT11M54S"
         },
         {
           "videoId": "dCP9Nd8LkAE",
@@ -2394,6 +2394,13 @@
           "duration": "PT6M38S"
         },
         {
+          "videoId": "bqem3zmqDfQ",
+          "title": "[&DAY] VLOG in Kanagawa | HAPPY YUMA DAY | YUMA 생일 기념 딸기 축제에 간 네코즈😼🍓 - &TEAM",
+          "channel": "&TEAM",
+          "publishedAt": "2024-04-04T11:00:01Z",
+          "duration": "PT8M53S"
+        },
+        {
           "videoId": "JEZ1G1Owyz4",
           "title": "즐거운학교생활브이로그축제 1탄-1학년6반",
           "channel": "여중의 전설",
@@ -2408,11 +2415,11 @@
           "duration": "PT4M28S"
         },
         {
-          "videoId": "vuspruUMSCg",
-          "title": "🇱🇦 미스 라오와 함께 몽족축제에 갔습니다! 몽족 여성들에게 직접 물어봤습니다｜노마드 반퇴",
-          "channel": "노마드 반퇴",
-          "publishedAt": "2026-12-14T10:07:04Z",
-          "duration": "PT10M"
+          "videoId": "sCLp7hEPpw0",
+          "title": "[즐거운생활백서] 밤하늘을 수놓는 신비로운 빛, 무주 반딧불 축제 현장 속으로",
+          "channel": "JTV ON",
+          "publishedAt": "2025-09-11T00:26:53Z",
+          "duration": "PT10M1S"
         },
         {
           "videoId": "KLpDlS9R6hI",
@@ -2429,13 +2436,6 @@
           "duration": "PT2H28M27S"
         },
         {
-          "videoId": "qbti_tVchRU",
-          "title": "[KPOP Playlist] 올 것이 온 감다살 케이팝 노동요",
-          "channel": "오이는빼주세요",
-          "publishedAt": "2026-10-17T11:01:10Z",
-          "duration": "PT1H42M32S"
-        },
-        {
           "videoId": "JPg4E4w_ZyE",
           "title": "Playlistㅣ2010년대 신나는 댄스곡 모음ㅣ9n년생을 위한 노동요",
           "channel": "팡팡플리",
@@ -2443,11 +2443,11 @@
           "duration": "PT4H40M21S"
         },
         {
-          "videoId": "ZUW47tZkwkg",
-          "title": "[𝐩𝐥𝐚𝐲𝐥𝐢𝐬𝐭] 저 정말 바라는 거 없어요",
-          "channel": "음악저장소",
-          "publishedAt": "2026-09-20T13:00:23Z",
-          "duration": "PT27M18S"
+          "videoId": "qbti_tVchRU",
+          "title": "[KPOP Playlist] 올 것이 온 감다살 케이팝 노동요",
+          "channel": "오이는빼주세요",
+          "publishedAt": "2026-10-17T11:01:10Z",
+          "duration": "PT1H42M32S"
         },
         {
           "videoId": "TgPofB-oUcw",
@@ -2457,18 +2457,11 @@
           "duration": "PT1H19M47S"
         },
         {
-          "videoId": "mg5OWdP3DL8",
-          "title": "𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭 틀기만 해도 기분이 좋아지는 플리☀️🌿 (광고없음) 국내 노래 모음",
-          "channel": "오늘의 플리",
-          "publishedAt": "2026-08-13T04:38:32Z",
-          "duration": "PT10H3M24S"
-        },
-        {
-          "videoId": "L3fvGsxqpFc",
-          "title": "𝐏𝐋𝐀𝐘𝐋𝐈𝐒𝐓  딴 거 필요 없어. 이거 틀면 그냥 기분 날아감.zip 신나는 팝송 다 모아놨음!",
-          "channel": "주인장 𝐏𝐋𝐀𝐘𝐋𝐈𝐒𝐓",
-          "publishedAt": "2025-02-09T14:22:47Z",
-          "duration": "PT2H55M22S"
+          "videoId": "-QxO5wZJsJY",
+          "title": "[Playlist] 기절할 정도로 느낌 좋은 띵곡들 싹 다 모음✨🔥🎧 | 아무생각 없이 틀어놓으면 기분 좋아지는 둠칫 감성 국내 노래모음 | 노동요 카페 매장음악 플레이리스트",
+          "channel": "남자사람친구",
+          "publishedAt": "2026-11-26T21:30:08Z",
+          "duration": "PT2H31M52S"
         },
         {
           "videoId": "8X6mVeCH2tM",
@@ -2478,6 +2471,20 @@
           "duration": "PT11H8M"
         },
         {
+          "videoId": "ZUW47tZkwkg",
+          "title": "[𝐩𝐥𝐚𝐲𝐥𝐢𝐬𝐭] 저 정말 바라는 거 없어요",
+          "channel": "음악저장소",
+          "publishedAt": "2026-09-20T13:00:23Z",
+          "duration": "PT27M18S"
+        },
+        {
+          "videoId": "L3fvGsxqpFc",
+          "title": "𝐏𝐋𝐀𝐘𝐋𝐈𝐒𝐓  딴 거 필요 없어. 이거 틀면 그냥 기분 날아감.zip 신나는 팝송 다 모아놨음!",
+          "channel": "주인장 𝐏𝐋𝐀𝐘𝐋𝐈𝐒𝐓",
+          "publishedAt": "2025-02-09T14:22:47Z",
+          "duration": "PT2H55M22S"
+        },
+        {
           "videoId": "XCOWHSdC7n0",
           "title": "[𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭] 이 춤 모르는 사람 없잖아?ㅎㅋㅋ 아이돌 안무 플리",
           "channel": "쫖박스",
@@ -2485,18 +2492,11 @@
           "duration": "PT1H8M53S"
         },
         {
-          "videoId": "YtZe_wITDr0",
-          "title": "[playlist] 댕댕 울리면 매일 찾아와줄래?",
-          "channel": "le",
-          "publishedAt": "2026-08-30T03:38:26Z",
-          "duration": "PT21M14S"
-        },
-        {
-          "videoId": "EH6tTnpUaRI",
-          "title": "도파민 터지는 케이팝 노동요 | KPOP Playlist 🎧",
-          "channel": "달플리 𝑷𝒍𝒂𝒚𝒍𝒊𝒔𝒕 ",
-          "publishedAt": "2026-10-25T03:00:29Z",
-          "duration": "PT2H15M32S"
+          "videoId": "b7-kpSwkSMw",
+          "title": "신나는 여름 노래 모음🍋 경쾌하고 청량한 플레이리스트, 광고없음 🌿 Design making tutorial",
+          "channel": "Blue rain",
+          "publishedAt": "2026-07-12T23:00:02Z",
+          "duration": "PT2H59M27S"
         }
       ]
     },
@@ -2513,18 +2513,11 @@
           "duration": "PT7M42S"
         },
         {
-          "videoId": "f7NmOLbPTSs",
-          "title": "늦은 밤 눈물 흘리며 버스기사 찾아온 학생의 사연",
-          "channel": "포크포크",
-          "publishedAt": "2023-01-03T10:42:53Z",
-          "duration": "PT3M7S"
-        },
-        {
-          "videoId": "TSMbCPP74NM",
-          "title": "ENG) 가장 감동적인 사회실험 BEST 3  The most touching social experiment  BEST 3 사회 실험 감동 모음집",
-          "channel": "일미터 One_Meter",
-          "publishedAt": "2021-12-31T09:00:24Z",
-          "duration": "PT10M28S"
+          "videoId": "46chKtDaAvE",
+          "title": "아직 살만한 세상..어느 접촉사고 현장의 아름다운 포옹",
+          "channel": "엠빅뉴스",
+          "publishedAt": "2021-11-07T08:09:12Z",
+          "duration": "PT3M18S"
         },
         {
           "videoId": "mw48e14PXaw",
@@ -2534,32 +2527,18 @@
           "duration": "PT17M37S"
         },
         {
-          "videoId": "46chKtDaAvE",
-          "title": "아직 살만한 세상..어느 접촉사고 현장의 아름다운 포옹",
-          "channel": "엠빅뉴스",
-          "publishedAt": "2021-11-07T08:09:12Z",
-          "duration": "PT3M18S"
+          "videoId": "f7NmOLbPTSs",
+          "title": "늦은 밤 눈물 흘리며 버스기사 찾아온 학생의 사연",
+          "channel": "포크포크",
+          "publishedAt": "2023-01-03T10:42:53Z",
+          "duration": "PT3M7S"
         },
         {
-          "videoId": "d5gvWummEp4",
-          "title": "[삶에 지친 당신을 위한 명대사] 🍀살면서 넘어져도 괜찮아. 네 잘못 아니야. 알지? | 📺고화질2160p 권장",
-          "channel": "Nn의 상상은 영상이 된다",
-          "publishedAt": "2023-09-09T11:29:34Z",
-          "duration": "PT7M25S"
-        },
-        {
-          "videoId": "xWw6TJ3vWjE",
-          "title": "마음이 따뜻해지는 동영상 - 당신은 누군가에게 힘이 되어주는 사람입니다",
-          "channel": "YEDAYE M",
-          "publishedAt": "2014-06-12T03:04:18Z",
-          "duration": "PT3M6S"
-        },
-        {
-          "videoId": "4RPc3nFAMFM",
-          "title": "유독 힘든 날 보면 위로가 되는 드라마속 명대사",
-          "channel": "짧은명언:AWAKE",
-          "publishedAt": "2025-07-20T06:00:08Z",
-          "duration": "PT4M50S"
+          "videoId": "E1WUxr-_xpg",
+          "title": "세계를 울린 태국의 한 감동 영상 / heart touching video",
+          "channel": "Helper's High 헬퍼스하이",
+          "publishedAt": "2020-11-04T05:50:46Z",
+          "duration": "PT4M2S"
         },
         {
           "videoId": "KluDPXom52U",
@@ -2576,18 +2555,39 @@
           "duration": "PT3M7S"
         },
         {
-          "videoId": "FVbAk9q8KFM",
-          "title": "[#명플리] 편안함에 이르렀나. 어두웠던 일상이 밝아지기까지 서로를 위로했던 이지은 X 이선균의 대화 모음 | #나의아저씨 #Diggle",
-          "channel": "tvN D ENT",
-          "publishedAt": "2020-12-14T14:00:04Z",
-          "duration": "PT20M31S"
+          "videoId": "4RPc3nFAMFM",
+          "title": "유독 힘든 날 보면 위로가 되는 드라마속 명대사",
+          "channel": "짧은명언:AWAKE",
+          "publishedAt": "2025-07-20T06:00:08Z",
+          "duration": "PT4M50S"
         },
         {
-          "videoId": "BSznwQvcCcA",
-          "title": "사랑스러운 연기와 따뜻한 영상미로 전하는 마을 가장 작은 영웅의 기적 같은 이야기 [영화리뷰/결말포함]",
-          "channel": "디토이야기",
-          "publishedAt": "2025-05-21T10:59:24Z",
-          "duration": "PT35M9S"
+          "videoId": "GcG7s4EghFk",
+          "title": "[실험카메라] 가장 감동적인 순간들 BEST3 ㅣ사회실험ㅣ",
+          "channel": "오도씨(ODOSSI)",
+          "publishedAt": "2021-12-26T03:00:05Z",
+          "duration": "PT33M42S"
+        },
+        {
+          "videoId": "ERCoQDXtQPk",
+          "title": "교실이 눈물바다가 되어버린 스승의 날(feat 어버이 날)",
+          "channel": "교육부",
+          "publishedAt": "2025-05-08T05:12:44Z",
+          "duration": "PT12M25S"
+        },
+        {
+          "videoId": "TSMbCPP74NM",
+          "title": "ENG) 가장 감동적인 사회실험 BEST 3  The most touching social experiment  BEST 3 사회 실험 감동 모음집",
+          "channel": "일미터 One_Meter",
+          "publishedAt": "2021-12-31T09:00:24Z",
+          "duration": "PT10M28S"
+        },
+        {
+          "videoId": "xWw6TJ3vWjE",
+          "title": "마음이 따뜻해지는 동영상 - 당신은 누군가에게 힘이 되어주는 사람입니다",
+          "channel": "YEDAYE M",
+          "publishedAt": "2014-06-12T03:04:18Z",
+          "duration": "PT3M6S"
         },
         {
           "videoId": "wALLCnXmvMY",
@@ -2597,18 +2597,25 @@
           "duration": "PT4M25S"
         },
         {
-          "videoId": "qhxUUXyocCU",
-          "title": "[감동영상] 세상에서 가장 따뜻한 밥상: '엄마의 밥' (AIA LIFE - The Best Homemade Meal Ever) by AIA생명",
-          "channel": "AIA생명",
-          "publishedAt": "2015-02-16T06:45:17Z",
-          "duration": "PT6M5S"
+          "videoId": "dBtHRpoBPO0",
+          "title": "(눈물주의) 딸아, 너만 행복하면 아빠는 괜찮다, 폭싹 속았수다",
+          "channel": "몹스토리",
+          "publishedAt": "2024-12-22T09:00:40Z",
+          "duration": "PT10M46S"
         },
         {
-          "videoId": "UHTY5EaTYvk",
-          "title": "참 괜찮은 말들ㅣ위로가 되는 이야기ㅣ박지현 에세이ㅣ책 읽어주는 남자ㅣ잠잘 때 듣는ㅣ오디오북 ASMR",
-          "channel": "따듯한 목소리 현준",
-          "publishedAt": "2025-10-05T13:30:26Z",
-          "duration": "PT1H49M57S"
+          "videoId": "FVbAk9q8KFM",
+          "title": "[#명플리] 편안함에 이르렀나. 어두웠던 일상이 밝아지기까지 서로를 위로했던 이지은 X 이선균의 대화 모음 | #나의아저씨 #Diggle",
+          "channel": "tvN D ENT",
+          "publishedAt": "2020-12-14T14:00:04Z",
+          "duration": "PT20M31S"
+        },
+        {
+          "videoId": "eOsW7Yp7SzQ",
+          "title": "눈물댐 개방하는 오열각 사회실험 TOP7",
+          "channel": "원더맨 WonderMan",
+          "publishedAt": "2025-04-12T08:00:38Z",
+          "duration": "PT36M8S"
         },
         {
           "videoId": "SAwFzCUnGOk",
@@ -2637,13 +2644,6 @@
           "channel": "yebaksa 예박사",
           "publishedAt": "2025-05-10T23:55:44Z",
           "duration": "PT17M51S"
-        },
-        {
-          "videoId": "GYhjIWKbtOs",
-          "title": "쉽게, 꾸준히 감사일기 쓰는 방법 • 감사일기 효과 • 이런 분들께 꼭 추천해요 !",
-          "channel": "하늘소녀",
-          "publishedAt": "2025-02-17T13:31:39Z",
-          "duration": "PT6M32S"
         }
       ]
     },
@@ -2688,32 +2688,11 @@
           "duration": "PT3H4M55S"
         },
         {
-          "videoId": "zhNW9R7V0-c",
-          "title": "아침에 들으면 기분좋아지는 가을음악, 요즘 듣기 좋은 노래, 일할때 듣기좋은 노래, 공부할때 듣는음악, 카페음악, playlist, 플레이리스트, 즐거워지는 노래, 플리,#bgm",
-          "channel": "Serenora - Healing Music",
-          "publishedAt": "2025-09-08T21:45:06Z",
-          "duration": "PT3H8M27S"
-        },
-        {
           "videoId": "lQhSefrjtUE",
           "title": "희망찬 아침을 만들어주는 아침에 듣기 좋은 노래 10곡  - Heony`s Music Cafe",
           "channel": "친절한이사장",
           "publishedAt": "2020-07-27T03:00:07Z",
           "duration": "PT39M5S"
-        },
-        {
-          "videoId": "hmq2mjTPFEY",
-          "title": "평화로운 겨울 아침에 듣기 좋은 음악 명품  클래식   | 아침에 듣기 좋은 음악",
-          "channel": "Aria classic | 아리아클래식",
-          "publishedAt": "2026-11-30T20:00:30Z",
-          "duration": "PT55M37S"
-        },
-        {
-          "videoId": "DIIwEJ4tr_Q",
-          "title": "Morning Piano | 긍정 에너지 가득!💪🏻 기분좋은 아침을 위한 피아노 연주",
-          "channel": "마인드피아노 MIND PIANO",
-          "publishedAt": "2023-02-01T00:36:48Z",
-          "duration": "PT10H1M41S"
         },
         {
           "videoId": "wksiOZc_sUA",
@@ -2723,11 +2702,18 @@
           "duration": "PT1H26M8S"
         },
         {
-          "videoId": "r0jtXc1Y-jE",
-          "title": "😊 아침부터 기분 좋게 행복해지는 노래 모음 🎧 가볍게 흥얼거리는 기분 좋게 행복한 노래 모음",
-          "channel": "행복",
-          "publishedAt": "2026-08-21T22:00:16Z",
-          "duration": "PT1H56M22S"
+          "videoId": "DIIwEJ4tr_Q",
+          "title": "Morning Piano | 긍정 에너지 가득!💪🏻 기분좋은 아침을 위한 피아노 연주",
+          "channel": "마인드피아노 MIND PIANO",
+          "publishedAt": "2023-02-01T00:36:48Z",
+          "duration": "PT10H1M41S"
+        },
+        {
+          "videoId": "BTVKPASTWfI",
+          "title": "🎹🪴🍀 아침 향기 (Morning Scent) 아침을 노래하는 피아노 / Morning Piano / 1시간 반복 듣기",
+          "channel": "Song Kwangsik / 송광식 official",
+          "publishedAt": "2025-09-14T22:00:19Z",
+          "duration": "PT1H20S"
         },
         {
           "videoId": "3Rad2iw6-Sg",
@@ -2737,11 +2723,11 @@
           "duration": "PT2H15M27S"
         },
         {
-          "videoId": "GFXipH0s3a0",
-          "title": "🎄 크리스마스를 기다리는 파리의 겨울 클래식 | 아침에 듣기 좋은 편안한 클래식 음악 | 독서·휴식 | Winter Classical Music",
-          "channel": "Moonlight replay",
-          "publishedAt": "2026-11-17T04:44:30Z",
-          "duration": "PT1H33M43S"
+          "videoId": "r0jtXc1Y-jE",
+          "title": "😊 아침부터 기분 좋게 행복해지는 노래 모음 🎧 가볍게 흥얼거리는 기분 좋게 행복한 노래 모음",
+          "channel": "행복",
+          "publishedAt": "2026-08-21T22:00:16Z",
+          "duration": "PT1H56M22S"
         },
         {
           "videoId": "gfNj3mi8A-0",
@@ -2749,6 +2735,13 @@
           "channel": "OOOffi",
           "publishedAt": "2026-03-02T22:00:43Z",
           "duration": "PT10H36M42S"
+        },
+        {
+          "videoId": "ybsKKXDXlJ4",
+          "title": "기분 좋은 하루의 시작❣️ 밝은 느낌의 피아노 연주 10시간 모음🎹 (중간광고없음, 공부, 집중, 일, 힐링, 매장, 카페음악) Relaxing Piano Music",
+          "channel": "몽렉싱피아노 MONGLAXING PIANO",
+          "publishedAt": "2024-08-28T22:45:01Z",
+          "duration": "PT10H31M34S"
         },
         {
           "videoId": "D2WezFoeswI",
@@ -2765,18 +2758,18 @@
           "duration": "PT1H52M40S"
         },
         {
-          "videoId": "BTVKPASTWfI",
-          "title": "🎹🪴🍀 아침 향기 (Morning Scent) 아침을 노래하는 피아노 / Morning Piano / 1시간 반복 듣기",
-          "channel": "Song Kwangsik / 송광식 official",
-          "publishedAt": "2025-09-14T22:00:19Z",
-          "duration": "PT1H20S"
+          "videoId": "zhNW9R7V0-c",
+          "title": "아침에 들으면 기분좋아지는 가을음악, 요즘 듣기 좋은 노래, 일할때 듣기좋은 노래, 공부할때 듣는음악, 카페음악, playlist, 플레이리스트, 즐거워지는 노래, 플리,#bgm",
+          "channel": "Serenora - Healing Music",
+          "publishedAt": "2025-09-08T21:45:06Z",
+          "duration": "PT3H8M27S"
         },
         {
-          "videoId": "loQcvC1SdWk",
-          "title": "🍀🍂 10월 첫 아침, 첫 곡부터 참 따뜻한 이 노래 정말 좋다 ☕ 커피와 함께 편안하게 듣는 7080 추억의 올드팝 모음 🎧",
-          "channel": "행운을담은 올드팝  ",
-          "publishedAt": "2026-09-30T21:55:29Z",
-          "duration": "PT1H31M20S"
+          "videoId": "yey5tJ5V39U",
+          "title": "아침에 활기차게 듣는 행복음악 ☀️ 생기를 돋우는 긍정 메세지",
+          "channel": "케어멜로디 caremelody",
+          "publishedAt": "2022-11-14T00:00:31Z",
+          "duration": "PT3H1M"
         },
         {
           "videoId": "HKgTs_Fo4N8",
@@ -2786,11 +2779,18 @@
           "duration": "PT1H44M15S"
         },
         {
-          "videoId": "ybsKKXDXlJ4",
-          "title": "기분 좋은 하루의 시작❣️ 밝은 느낌의 피아노 연주 10시간 모음🎹 (중간광고없음, 공부, 집중, 일, 힐링, 매장, 카페음악) Relaxing Piano Music",
-          "channel": "몽렉싱피아노 MONGLAXING PIANO",
-          "publishedAt": "2024-08-28T22:45:01Z",
-          "duration": "PT10H31M34S"
+          "videoId": "vfWwL4N8CM4",
+          "title": "𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭 기분 좋은 하루의 시작",
+          "channel": "사계 ꜰᴏᴜʀ sᴇᴀsᴏɴs",
+          "publishedAt": "2024-02-05T23:00:30Z",
+          "duration": "PT1H5M41S"
+        },
+        {
+          "videoId": "AKkO5Y2w-9E",
+          "title": "아침 햇살과 어울리는 모닝 커피 음악 #3 감미로운 감성음악",
+          "channel": "카페 브리즈 힐링음악",
+          "publishedAt": "2025-05-28T12:58:44Z",
+          "duration": "PT14M16S"
         }
       ]
     },
@@ -2807,13 +2807,6 @@
           "duration": "PT1H49M1S"
         },
         {
-          "videoId": "-wJSdsmH-pE",
-          "title": "Cafe Playlist ☕ 이 노래 뭐예요? 손님들이 물어보는 감성 음악 🎶☕",
-          "channel": "cherry cafe",
-          "publishedAt": "2025-02-14T00:17:16Z",
-          "duration": "PT3H2M34S"
-        },
-        {
           "videoId": "3SAfcUYWwkA",
           "title": "[playlist] ❄️눈내리는 숲속 카페에서 듣기 좋은 | 잔잔한 감성 팝 카페음악 #101 🎶| Winter lo-fi pop ballad cafemusic",
           "channel": "Lofi Breeze",
@@ -2828,13 +2821,6 @@
           "duration": "PT3H25M24S"
         },
         {
-          "videoId": "HbBjHIwtjlI",
-          "title": "[Playlist] 지친 당신을 위로해 줄 새벽 감성 유스케 플레이리스트🌙 | #유플리 | KBS 유희열의 스케치북",
-          "channel": "KBS StarTV: 인물사전",
-          "publishedAt": "2022-12-15T13:00:07Z",
-          "duration": "PT1H1M27S"
-        },
-        {
           "videoId": "bmxICIwNDKg",
           "title": "𝘱𝘭𝘢𝘺𝘭𝘪𝘴𝘵 첫 소절부터 너무 좋잖아..💗 요즘 감성 팝송 노래 모음 | 하루종일 듣기 좋은 플레이리스트",
           "channel": "seroma room",
@@ -2842,11 +2828,11 @@
           "duration": "PT9H51M"
         },
         {
-          "videoId": "_F78rw1jy2M",
-          "title": "[#again_playlist] 날씨 좋은 날☀️, 피크닉 가서 들으면 기분 좋아지는 플레이리스트 🌿 | KBS 방송",
-          "channel": "Again 가요톱10 : KBS KPOP Classic",
-          "publishedAt": "2024-04-18T12:00:06Z",
-          "duration": "PT1H25M41S"
+          "videoId": "HbBjHIwtjlI",
+          "title": "[Playlist] 지친 당신을 위로해 줄 새벽 감성 유스케 플레이리스트🌙 | #유플리 | KBS 유희열의 스케치북",
+          "channel": "KBS StarTV: 인물사전",
+          "publishedAt": "2022-12-15T13:00:07Z",
+          "duration": "PT1H1M27S"
         },
         {
           "videoId": "908EF3jM88o",
@@ -2863,13 +2849,6 @@
           "duration": "PT1H4M38S"
         },
         {
-          "videoId": "gnOs_4k69dE",
-          "title": "𝒑𝒍𝒂𝒚𝒍𝒊𝒔𝒕. 주말 + 음악 = 완벽한 드라이브 🌟 | 비긴어게인 신나는 플레이리스트 🚗💨  l 비긴어게인 코리아 l JTBC 200809 방송 외",
-          "channel": "DJ티비씨",
-          "publishedAt": "2024-10-19T05:00:34Z",
-          "duration": "PT35M1S"
-        },
-        {
           "videoId": "Q6VpiPcX1yY",
           "title": "𝙿𝚕𝚊𝚢𝚕𝚒𝚜𝚝 : 아침에 딱 좋은 감성 팝 & R&B 🎧 | 기분 좋은 시작을 위한 플레이리스트",
           "channel": "Taeyang (태양)",
@@ -2877,32 +2856,18 @@
           "duration": "PT3H33M43S"
         },
         {
-          "videoId": "EkjRoXld39Y",
-          "title": "분위기 무조건 좋아지는 감성 팝송✨ | Chill Vibe Mix🎧 | 매장·산책음악",
-          "channel": "SISO Wave",
-          "publishedAt": "2025-10-15T23:00:14Z",
-          "duration": "PT3H54M12S"
+          "videoId": "-wJSdsmH-pE",
+          "title": "Cafe Playlist ☕ 이 노래 뭐예요? 손님들이 물어보는 감성 음악 🎶☕",
+          "channel": "cherry cafe",
+          "publishedAt": "2025-02-14T00:17:16Z",
+          "duration": "PT3H2M34S"
         },
         {
-          "videoId": "oA7tl98aRkU",
-          "title": "[𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭] \" 없던 기억까지 만들어서 감성 타는중 \" 느좋 팝송 플레이리스트playlist",
-          "channel": "뚜비두밥",
-          "publishedAt": "2025-05-24T12:52:22Z",
-          "duration": "PT27M12S"
-        },
-        {
-          "videoId": "l3rA0WjsaNM",
-          "title": "[Playlist] 초록빛 향기 머무는 여름날과 어울리는 음악 | 잔잔한 감성팝 카페음악  | Healing lo-fi pop ballad cafe music | 여름 플레이리스트",
-          "channel": "낡은 레코드",
-          "publishedAt": "2026-05-23T01:00:19Z",
-          "duration": "PT1H17M54S"
-        },
-        {
-          "videoId": "nzDDOE8qWG0",
-          "title": "𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭 첫 곡부터 합격.. 120분 국내 감성힙합 💿 | R&B 인스타 느좋 플리",
-          "channel": "UYoung Wave",
-          "publishedAt": "2025-08-18T11:01:21Z",
-          "duration": "PT2H1M52S"
+          "videoId": "gnOs_4k69dE",
+          "title": "𝒑𝒍𝒂𝒚𝒍𝒊𝒔𝒕. 주말 + 음악 = 완벽한 드라이브 🌟 | 비긴어게인 신나는 플레이리스트 🚗💨  l 비긴어게인 코리아 l JTBC 200809 방송 외",
+          "channel": "DJ티비씨",
+          "publishedAt": "2024-10-19T05:00:34Z",
+          "duration": "PT35M1S"
         },
         {
           "videoId": "38lqI1HxSlg",
@@ -2912,6 +2877,20 @@
           "duration": "PT1H23M27S"
         },
         {
+          "videoId": "_F78rw1jy2M",
+          "title": "[#again_playlist] 날씨 좋은 날☀️, 피크닉 가서 들으면 기분 좋아지는 플레이리스트 🌿 | KBS 방송",
+          "channel": "Again 가요톱10 : KBS KPOP Classic",
+          "publishedAt": "2024-04-18T12:00:06Z",
+          "duration": "PT1H25M41S"
+        },
+        {
+          "videoId": "xbpB110bOSw",
+          "title": "ᴘʟᴀʏʟɪꜱᴛ | 매장에서 틀어놓기 좋은 감성팝송 플레이리스트🎶 도입부부터 좋은 팝송모음 (중간광고 없는 10시간 연속재생 버전)",
+          "channel": "턴온뮤직 TurnOnMusic",
+          "publishedAt": "2025-07-10T23:30:32Z",
+          "duration": "PT10H52M9S"
+        },
+        {
           "videoId": "JaHZCjts8ug",
           "title": "🎤가을 감성! 듣는 내내 눈물 나는 슬픈 인생 노래ㅣ위로의 노래ㅣ트로트 발라드ㅣ최신 감성 트로트 #10 (2회 연속 듣기)",
           "channel": "반짝이는 음악다방",
@@ -2919,11 +2898,11 @@
           "duration": "PT7M40S"
         },
         {
-          "videoId": "QTxDGbq0_pY",
-          "title": "𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭 아침부터 텐션 미쳤다 - 오늘 하루 분위기 책임질 감성 힙합/R&B 플리 🔥♥️",
-          "channel": "Her Track",
-          "publishedAt": "2025-07-19T22:30:05Z",
-          "duration": "PT3H11M28S"
+          "videoId": "EkjRoXld39Y",
+          "title": "분위기 무조건 좋아지는 감성 팝송✨ | Chill Vibe Mix🎧 | 매장·산책음악",
+          "channel": "SISO Wave",
+          "publishedAt": "2025-10-15T23:00:14Z",
+          "duration": "PT3H54M12S"
         },
         {
           "videoId": "pJKWFVv7Pjo",
@@ -2933,11 +2912,32 @@
           "duration": "PT27M12S"
         },
         {
-          "videoId": "bAxwFZfG1OM",
-          "title": "최신 댄스팝🎵기분 UP / FAST BEAT 레트로 감성 댄스🎧2026 최신팝송",
-          "channel": "GAON MUSIC",
-          "publishedAt": "2026-05-29T03:36:11Z",
-          "duration": "PT1H4M46S"
+          "videoId": "T9yBEq9P6rQ",
+          "title": "예쁜동요 연속듣기💙 오늘 하루 감성 충전! 신나는동요부터 잔잔한 동요까지~ 동화 같은 이야기가 담긴 동요모음으로 아름다운 마음 가꿔요~🌷 광고없는동요 한시간! 키즈멜로디 창작동요",
+          "channel": "키즈멜로디Kids Melody",
+          "publishedAt": "2022-08-23T23:00:10Z",
+          "duration": "PT1H1M31S"
+        },
+        {
+          "videoId": "oA7tl98aRkU",
+          "title": "[𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭] \" 없던 기억까지 만들어서 감성 타는중 \" 느좋 팝송 플레이리스트playlist",
+          "channel": "뚜비두밥",
+          "publishedAt": "2025-05-24T12:52:22Z",
+          "duration": "PT27M12S"
+        },
+        {
+          "videoId": "PRfXz1iN3_o",
+          "title": "𝐏𝐋𝐀𝐘𝐋𝐈𝐒𝐓 새벽감성 인디 플레이리스트🌙🎧 | 잔나비, 카더가든, 최유리, 허회경, 10cm, 검정치마, 너드커넥션, 아이유",
+          "channel": "주인장 𝐏𝐋𝐀𝐘𝐋𝐈𝐒𝐓",
+          "publishedAt": "2025-02-13T10:11:48Z",
+          "duration": "PT1H59M25S"
+        },
+        {
+          "videoId": "l3rA0WjsaNM",
+          "title": "[Playlist] 초록빛 향기 머무는 여름날과 어울리는 음악 | 잔잔한 감성팝 카페음악  | Healing lo-fi pop ballad cafe music | 여름 플레이리스트",
+          "channel": "낡은 레코드",
+          "publishedAt": "2026-05-23T01:00:19Z",
+          "duration": "PT1H17M54S"
         }
       ]
     },
@@ -2982,6 +2982,13 @@
           "duration": "PT6M25S"
         },
         {
+          "videoId": "n4Mdh3TEq_k",
+          "title": "힘든 하루를 위로하는 푸른 파도 소리 바다 ASMR 🌊 불면증 수면 스트레스 완화를 위한 자연의 소리",
+          "channel": "힐링포유 Healing for you",
+          "publishedAt": "2023-09-13T09:14:15Z",
+          "duration": "PT8H"
+        },
+        {
           "videoId": "Bp1ix8mosgM",
           "title": "[힐링_음악] 평화로운 하늘풍경 - 경음악 1시간듣기 (편안한 음악/ 하늘 영상/ 구름 영상)",
           "channel": "Relaxing music [Castle of mind] (Healing 마음의 궁전)",
@@ -3003,13 +3010,6 @@
           "duration": "PT3H9M46S"
         },
         {
-          "videoId": "imECMymNsjQ",
-          "title": "South Korea 4K - Scenic Relaxation Film With Calming Music",
-          "channel": "Scenic Relaxation",
-          "publishedAt": "2025-08-24T12:01:15Z",
-          "duration": "PT1H24S"
-        },
-        {
           "videoId": "bKeMmo2x4YI",
           "title": "Peaceful Winter Park Beautiful Canada Winter 눈 내린후 평화로운 자연풍경 휴식같은 겨울 공원풍경 차분해지는 마음 휴식영상 잔잔해 지는 마음",
           "channel": " 캐나다 하루산책 Canada Daywalk ",
@@ -3017,25 +3017,18 @@
           "duration": "PT8M45S"
         },
         {
+          "videoId": "imECMymNsjQ",
+          "title": "South Korea 4K - Scenic Relaxation Film With Calming Music",
+          "channel": "Scenic Relaxation",
+          "publishedAt": "2025-08-24T12:01:15Z",
+          "duration": "PT1H24S"
+        },
+        {
           "videoId": "B9VRvOKKwfs",
           "title": "SWITZERLAND • 4K Relaxation Film: Winter to Spring • Relaxing Music - Nature 4k Video Ultra HD",
           "channel": "Relaxation Film",
           "publishedAt": "2022-04-30T12:30:03Z",
           "duration": "PT3H2M7S"
-        },
-        {
-          "videoId": "Xhulyiykpco",
-          "title": "평화로운 겨울 아침을 위한  힐링 음악 명품 클래식  |   아침에 듣기 좋은 음악",
-          "channel": "Aria classic | 아리아클래식",
-          "publishedAt": "2026-12-09T20:00:00Z",
-          "duration": "PT1H9M9S"
-        },
-        {
-          "videoId": "XpwAlg4JlzA",
-          "title": "오늘도 깊은 잠에 빠지게 만드는 평화로운 시골 빗소리 ASMR  | 수면유도 백색소음",
-          "channel": "Cozy Rainy Days ASMR",
-          "publishedAt": "2026-12-15T12:00:06Z",
-          "duration": "PT6H1S"
         },
         {
           "videoId": "zNUPesGgBQY",
@@ -3052,6 +3045,20 @@
           "duration": "PT8M4S"
         },
         {
+          "videoId": "UYmvFzDuO5k",
+          "title": "The Most Beautiful Earth Scenes Captured in 4K HDR (60FPS) |",
+          "channel": "8K VISION",
+          "publishedAt": "2025-04-26T13:00:58Z",
+          "duration": "PT55M39S"
+        },
+        {
+          "videoId": "XpwAlg4JlzA",
+          "title": "오늘도 깊은 잠에 빠지게 만드는 평화로운 시골 빗소리 ASMR  | 수면유도 백색소음",
+          "channel": "Cozy Rainy Days ASMR",
+          "publishedAt": "2026-12-15T12:00:06Z",
+          "duration": "PT6H1S"
+        },
+        {
           "videoId": "IHt4kgF-Ytk",
           "title": "마음이 편안해지는 힐링음악 3시간 🎵 아침음악, 편안한음악, 스트레스해소음악 (Winter Love)",
           "channel": "힐링트리뮤직 Healing Tree Music & Sounds",
@@ -3064,13 +3071,6 @@
           "channel": "MusicStorage",
           "publishedAt": "2024-09-03T16:30:17Z",
           "duration": "PT34M39S"
-        },
-        {
-          "videoId": "8suAp-5ghXw",
-          "title": "영국 숲속의 불루벨꽃 풍경 / 평화로운 힐링 영상",
-          "channel": "HS storyboard",
-          "publishedAt": "2019-05-11T01:13:28Z",
-          "duration": "PT7M18S"
         },
         {
           "videoId": "9BCd7qcQRuc",
@@ -3115,11 +3115,11 @@
           "duration": "PT10H37S"
         },
         {
-          "videoId": "9bHLr1Hpy0I",
-          "title": "비 오는 날 시골 아궁이 장작 타는 소리 | 불면증 해소 스트레스 완화 수면 ASMR",
+          "videoId": "WPlZUsbWqBc",
+          "title": "편안히 잠드는 고요한 시골 가을밤 풀벌레 소리 백색소음 귀뚜라미",
           "channel": "소리바구니 SoriBaguni ASMR",
-          "publishedAt": "2025-10-09T12:30:11Z",
-          "duration": "PT8H"
+          "publishedAt": "2022-09-05T19:00:28Z",
+          "duration": "PT5H26M55S"
         },
         {
           "videoId": "pywxuQJk3vc",
@@ -3150,18 +3150,11 @@
           "duration": "PT11H29M25S"
         },
         {
-          "videoId": "7ge_rh55RsA",
-          "title": "[8시간] 풀벌레 소리 ASMR 10분후소등 l 포근한 밤소리 l 수면유도 백색소음 l 잠 잘때 듣는 l 꿀잠 l Night Ambience Nature Crickets",
-          "channel": "숲해설가 숲이야기 김포스",
-          "publishedAt": "2020-04-02T14:45:00Z",
-          "duration": "PT8H11M59S"
-        },
-        {
-          "videoId": "n4Mdh3TEq_k",
-          "title": "힘든 하루를 위로하는 푸른 파도 소리 바다 ASMR 🌊 불면증 수면 스트레스 완화를 위한 자연의 소리",
-          "channel": "힐링포유 Healing for you",
-          "publishedAt": "2023-09-13T09:14:15Z",
-          "duration": "PT8H"
+          "videoId": "LMsUjtbro9s",
+          "title": "숲소리, 새소리, 바람 (고음질) | 10시간 | ASMR | 명상, 깊은 잠, 공부, 집중, 수면유도, 치유 | Forest & Birds Singing",
+          "channel": "Wonderland",
+          "publishedAt": "2019-03-04T01:44:18Z",
+          "duration": "PT10H"
         },
         {
           "videoId": "P7Igsp7KWFg",
@@ -3171,18 +3164,11 @@
           "duration": "PT41M24S"
         },
         {
-          "videoId": "RtPwBk0pqKE",
-          "title": "[명상음악] 우와 진짜 놀랍다. 하루10분 만병을 치료 해주는 힐링 명상 기치료 음악 및 영상, 스트레스 해소 음악, 긴장이완음악, 편안한 음악 (치유음악)",
-          "channel": "Relaxing Music Korea",
-          "publishedAt": "2020-04-05T20:00:04Z",
-          "duration": "PT6H3M6S"
-        },
-        {
-          "videoId": "LMsUjtbro9s",
-          "title": "숲소리, 새소리, 바람 (고음질) | 10시간 | ASMR | 명상, 깊은 잠, 공부, 집중, 수면유도, 치유 | Forest & Birds Singing",
-          "channel": "Wonderland",
-          "publishedAt": "2019-03-04T01:44:18Z",
-          "duration": "PT10H"
+          "videoId": "7ge_rh55RsA",
+          "title": "[8시간] 풀벌레 소리 ASMR 10분후소등 l 포근한 밤소리 l 수면유도 백색소음 l 잠 잘때 듣는 l 꿀잠 l Night Ambience Nature Crickets",
+          "channel": "숲해설가 숲이야기 김포스",
+          "publishedAt": "2020-04-02T14:45:00Z",
+          "duration": "PT8H11M59S"
         },
         {
           "videoId": "1xCfNv6mgWQ",
@@ -3192,46 +3178,60 @@
           "duration": "PT10H1S"
         },
         {
-          "videoId": "ZQWrleq-NhQ",
-          "title": "마음이 편안해지는 힐링음악☁숲 속 휴식음악,모닥불 소리,스트레스 해소음악,명상음악 - \"With Coffee\"",
-          "channel": "뮤직 메이트 Music Mate",
-          "publishedAt": "2021-01-03T06:00:19Z",
-          "duration": "PT3H16M2S"
+          "videoId": "2Y2-QaXm9cA",
+          "title": "시원한 계곡물소리 12시간 ASMR [ 12시간 자연소리 / 광고없음 / 명상음악 / 편안한 힐링 음악 / 백색소음 ]",
+          "channel": "Q tone sounds",
+          "publishedAt": "2023-04-02T09:31:46Z",
+          "duration": "PT11H59M59S"
         },
         {
-          "videoId": "W8H4m0VpO70",
-          "title": "따뜻한 겨울 분위기 마인크래프트 BGM & 장작 소리 ㅣ 백색소음 / ASMR / 잔잔한 BGM",
-          "channel": "주리어 폰",
-          "publishedAt": "2023-06-02T08:15:58Z",
-          "duration": "PT3H1S"
+          "videoId": "n4Mdh3TEq_k",
+          "title": "힘든 하루를 위로하는 푸른 파도 소리 바다 ASMR 🌊 불면증 수면 스트레스 완화를 위한 자연의 소리",
+          "channel": "힐링포유 Healing for you",
+          "publishedAt": "2023-09-13T09:14:15Z",
+          "duration": "PT8H"
         },
         {
-          "videoId": "WNDxs6oEKsY",
-          "title": "평화로운 시골집에서 듣는 부드러운 빗소리 ASMR | 잠들고 싶은 지금 듣는 수면 백색소음",
-          "channel": "Cozy Rainy Days ASMR",
-          "publishedAt": "2026-08-30T11:45:01Z",
-          "duration": "PT3H30M2S"
+          "videoId": "VdkDCUd6iP4",
+          "title": "물소리 🌿 마음이 편안해지는 계곡물소리 | 10시간 | 시냇물 흐르는 소리 | 물소리asmr 물소리 백색소음 | 공부 숙면 집중 | 물흐르는소리 ",
+          "channel": "힐링365",
+          "publishedAt": "2019-10-07T12:45:49Z",
+          "duration": "PT10H30S"
         },
         {
-          "videoId": "ri10d9TXXGE",
-          "title": "눈 뜨면 아침인 숲속 평온한 빗소리 | 🌲 깊은 수면을 위한 평온한 백색소음 (Rain Sounds for Sleeping)",
-          "channel": "Cozy Rain on Leaves",
-          "publishedAt": "2026-07-15T12:00:33Z",
-          "duration": "PT3H30M2S"
+          "videoId": "RtPwBk0pqKE",
+          "title": "[명상음악] 우와 진짜 놀랍다. 하루10분 만병을 치료 해주는 힐링 명상 기치료 음악 및 영상, 스트레스 해소 음악, 긴장이완음악, 편안한 음악 (치유음악)",
+          "channel": "Relaxing Music Korea",
+          "publishedAt": "2020-04-05T20:00:04Z",
+          "duration": "PT6H3M6S"
         },
         {
-          "videoId": "npqwKtWqNds",
-          "title": "이 음악을 들으면 모든 걱정이 사라질 거예요 [효과100%] - 마음이 편안해지는 힐링음악, 스트레스 해소, 수면, 명상음악",
-          "channel": "Yunchan Lim - 수면 음악 프로듀서",
-          "publishedAt": "2025-06-18T23:00:54Z",
-          "duration": "PT1H2M4S"
+          "videoId": "YaM2C3CBVPA",
+          "title": "듣자마자 바로 잠드는 산속 빗소리, [중간광고없음]10분후 검은 화면, 즉시 잠드는 편안한 수면을 위한 자연의 소리, ASMR",
+          "channel": "빗소리 자장가 Rain sound lullaby",
+          "publishedAt": "2025-11-27T15:01:10Z",
+          "duration": "PT7H"
         },
         {
-          "videoId": "QP_0LF5wJgE",
-          "title": "숲속 소리와 함께 듣는 피아노 찬양 (3시간) | Forest Sounds Piano Worship | 찬양 묵상 by 미니뮤직 (중간광고없음)",
-          "channel": "mini Music 미니뮤직",
-          "publishedAt": "2021-06-09T03:14:18Z",
-          "duration": "PT3H9M30S"
+          "videoId": "5laF499rBMw",
+          "title": "개울물 소리와 빗소리로 마음을 정화하는 자연의 소리 명상│청소년을 위한 10분 명상│피로한 몸과 마음을 다스리는 시간",
+          "channel": "정목스님의 유나방송",
+          "publishedAt": "2023-07-05T01:30:01Z",
+          "duration": "PT13M7S"
+        },
+        {
+          "videoId": "mgYVvL98VVY",
+          "title": "잠이 더 깊어지는 옛날 시골 개천 빗소리｜그리운 풍경으로 불면증 대신 숙면하는 힐링 ASMR",
+          "channel": "카메랄라 힐링 빗소리",
+          "publishedAt": "2025-07-13T13:24:31Z",
+          "duration": "PT3H16S"
+        },
+        {
+          "videoId": "RPTYBLDqBt4",
+          "title": "숲이 전해주는 상쾌함과 시원한 빗소리 ASMR, 스트레스 해소, 불면증 끝 숙면을 위한 백색소음",
+          "channel": "Healing Now ",
+          "publishedAt": "2023-12-21T12:00:20Z",
+          "duration": "PT8H29S"
         }
       ]
     },
@@ -3241,39 +3241,11 @@
       "label": "지루함",
       "videos": [
         {
-          "videoId": "X1FNYkGaPt8",
-          "title": "아직까지도 풀리지 않고 여전히 미스터리로 남아있는 전세계 고대도시 모아보기｜#골라듄다큐",
-          "channel": "EBSDocumentary (EBS 다큐)",
-          "publishedAt": "2025-07-19T09:00:48Z",
-          "duration": "PT1H47M45S"
-        },
-        {
           "videoId": "bWfP1yyp12A",
           "title": "(6부작) ⭐우주 미스터리 중독자라면 주목⭐ 그 누구도 풀지 못한 과학계의 미스터리 총집합 영상 4시간 풀버전 | 과학계 최대의 미스터리 1~6부 몰아보기 #BBC",
           "channel": "세상의 모든 다큐",
           "publishedAt": "2026-02-16T08:00:48Z",
           "duration": "PT4H9M50S"
-        },
-        {
-          "videoId": "5WLy5zc_nS8",
-          "title": "세계 곳곳에서 발견된 미스터리의 흔적들. [1시간 몰아보기][미스터리]",
-          "channel": "코드 레드",
-          "publishedAt": "2026-06-18T10:35:25Z",
-          "duration": "PT1H2M57S"
-        },
-        {
-          "videoId": "KN4ESkCxetQ",
-          "title": "수수께끼의 연속, 인기 미스테리 영상 몰아보기",
-          "channel": "궁금소",
-          "publishedAt": "2024-02-09T11:49:35Z",
-          "duration": "PT1H1M19S"
-        },
-        {
-          "videoId": "iij4YK6tmPQ",
-          "title": "세계 곳곳의 충격적인 미스터리 모음 - 『1시간 몰아보기』",
-          "channel": "시크릿서치",
-          "publishedAt": "2025-06-11T11:24:42Z",
-          "duration": "PT1H3M41S"
         },
         {
           "videoId": "7Ct4FNaJHlU",
@@ -3283,60 +3255,39 @@
           "duration": "PT1H15M2S"
         },
         {
+          "videoId": "KN4ESkCxetQ",
+          "title": "수수께끼의 연속, 인기 미스테리 영상 몰아보기",
+          "channel": "궁금소",
+          "publishedAt": "2024-02-09T11:49:35Z",
+          "duration": "PT1H1M19S"
+        },
+        {
+          "videoId": "JAS26jzWjZA",
+          "title": "과학으로도 풀리지 않은 태평양 심해의 미스터리｜태평양 심해 탐사｜수면다큐｜다큐프라임｜#골라듄다큐",
+          "channel": "EBSDocumentary (EBS 다큐)",
+          "publishedAt": "2025-01-23T10:30:13Z",
+          "duration": "PT1H51M31S"
+        },
+        {
+          "videoId": "M6puLHfp9ps",
+          "title": "세계 곳곳에서 발견된 충격적인 미스터리 기록들[12월의 몰아보기] [미스터리]",
+          "channel": "코드 레드",
+          "publishedAt": "2025-12-27T05:50:12Z",
+          "duration": "PT1H17M46S"
+        },
+        {
+          "videoId": "2A5YKYY7ytQ",
+          "title": "🌙성우 이지선이 직접 읽어드리는 | 세계의 미스터리_아직 풀리지 않은 다섯 개의 이야기| 잘 때 듣는 세계사[중간광고X]",
+          "channel": "잘듣세 - 잘 때 듣는 세계사",
+          "publishedAt": "2025-11-05T12:40:00Z",
+          "duration": "PT56M6S"
+        },
+        {
           "videoId": "bBeRD4E5eY4",
           "title": "[#다빈치노트] (3시간) 다빈치노트 레전드 of 레전드 미스터리 사건만 모아 봄;;😱 ☠️과학적으로 설명할 수 없는 자연 현상부터 미스터리한 괴담까지☠️ | #나중에또볼동영상",
           "channel": "디글 :Diggle",
           "publishedAt": "2023-12-31T11:30:13Z",
           "duration": "PT3H17M15S"
-        },
-        {
-          "videoId": "0nPAQfrDdMk",
-          "title": "우주에서 발견된 외계문명의 흔적과 현재까지도 풀리지 않는 달의 비밀 | 11월의 몰아보기",
-          "channel": "기묘한 밤",
-          "publishedAt": "2023-11-29T10:00:01Z",
-          "duration": "PT1H1M33S"
-        },
-        {
-          "videoId": "D2DdfSuQtvY",
-          "title": "[#티전드] 쥐+도마뱀+인간의 특징이 합쳐진 괴생명체!😨 지구 곳곳에서 발견된 정체를 알 수 없는 생명체 모음🌌 | #프리한19",
-          "channel": "tvN D ENT",
-          "publishedAt": "2022-11-21T12:00:07Z",
-          "duration": "PT45M37S"
-        },
-        {
-          "videoId": "gJqibSpB98Q",
-          "title": "기존 청동기 역사를 완전히 뒤집는 3000년 전 고대 마을이 등장했다 | KBS 20050520 방송",
-          "channel": "KBS 다큐",
-          "publishedAt": "2025-10-22T05:00:53Z",
-          "duration": "PT52M45S"
-        },
-        {
-          "videoId": "dBJGPkGY6vM",
-          "title": "남극의 얼음 아래에는 무엇이 있을까요? (풀버전: 67분) Antarctica #우주다큐 #수면다큐?",
-          "channel": "우주의 발견",
-          "publishedAt": "2025-06-28T11:48:00Z",
-          "duration": "PT1H7M25S"
-        },
-        {
-          "videoId": "3PT-tXTKbLU",
-          "title": "[3시간] 숨막히는 전개 때문에 잡생각이 사라짐. 몰입도 100% 토요미스테리 모음",
-          "channel": "디바제시카DeevaJessica",
-          "publishedAt": "2023-04-14T08:22:29Z",
-          "duration": "PT3H27M17S"
-        },
-        {
-          "videoId": "C9Pv4vH0Wbk",
-          "title": "술 마시고 동굴 탐험 간 4명의 대학생들. 그리고 통로를 막은 사람.",
-          "channel": "다큐스토리 844",
-          "publishedAt": "2025-03-07T10:00:13Z",
-          "duration": "PT14M50S"
-        },
-        {
-          "videoId": "bbCOuYFoIYQ",
-          "title": "이게 실화라고? 다큐 스릴러 맛집 넷플 추천작 | 김풍의 안 본 눈 삽니다",
-          "channel": "Netflix Korea 넷플릭스 코리아",
-          "publishedAt": "2025-03-14T09:00:00Z",
-          "duration": "PT23M27S"
         },
         {
           "videoId": "kx4KM5rJWtE",
@@ -3346,6 +3297,55 @@
           "duration": "PT2H56M23S"
         },
         {
+          "videoId": "3PT-tXTKbLU",
+          "title": "[3시간] 숨막히는 전개 때문에 잡생각이 사라짐. 몰입도 100% 토요미스테리 모음",
+          "channel": "디바제시카DeevaJessica",
+          "publishedAt": "2023-04-14T08:22:29Z",
+          "duration": "PT3H27M17S"
+        },
+        {
+          "videoId": "D2DdfSuQtvY",
+          "title": "[#티전드] 쥐+도마뱀+인간의 특징이 합쳐진 괴생명체!😨 지구 곳곳에서 발견된 정체를 알 수 없는 생명체 모음🌌 | #프리한19",
+          "channel": "tvN D ENT",
+          "publishedAt": "2022-11-21T12:00:07Z",
+          "duration": "PT45M37S"
+        },
+        {
+          "videoId": "zO_F2GGkNws",
+          "title": "현재까지도 미스터리로 남아있는 한순간에 증발하듯 사라진 사람들 | 6월의 몰아보기",
+          "channel": "기묘한 밤",
+          "publishedAt": "2024-06-20T10:01:02Z",
+          "duration": "PT1H7M3S"
+        },
+        {
+          "videoId": "bbCOuYFoIYQ",
+          "title": "이게 실화라고? 다큐 스릴러 맛집 넷플 추천작 | 김풍의 안 본 눈 삽니다",
+          "channel": "Netflix Korea 넷플릭스 코리아",
+          "publishedAt": "2025-03-14T09:00:00Z",
+          "duration": "PT23M27S"
+        },
+        {
+          "videoId": "5C5TcZ7ngcc",
+          "title": "히스토리 선정 전 세계에서 가장 미스터리한 7가지 사건들 [미스터리 그 이상의 것]",
+          "channel": "히스토리",
+          "publishedAt": "2021-07-14T07:00:00Z",
+          "duration": "PT11M13S"
+        },
+        {
+          "videoId": "iij4YK6tmPQ",
+          "title": "세계 곳곳의 충격적인 미스터리 모음 - 『1시간 몰아보기』",
+          "channel": "시크릿서치",
+          "publishedAt": "2025-06-11T11:24:42Z",
+          "duration": "PT1H3M41S"
+        },
+        {
+          "videoId": "TogKftwFAH0",
+          "title": "아직도 풀리지 않은 역사 속 최대 미스터리 20가지",
+          "channel": "Nariman",
+          "publishedAt": "2026-03-02T09:23:25Z",
+          "duration": "PT2H40M39S"
+        },
+        {
           "videoId": "jNbG1X7D5Ig",
           "title": "[기록의 이면] 세계 미스터리  14가지 특집 7부",
           "channel": "숨겨진 기록 3분",
@@ -3353,32 +3353,32 @@
           "duration": "PT51M51S"
         },
         {
-          "videoId": "-ENhvHdHyf4",
-          "title": "9시간 동안 듣는 과학이 설명하지 못한 미해결 미스터리 | 잠들기 좋은 역사 이야기",
-          "channel": "Nariman",
-          "publishedAt": "2026-05-16T13:24:00Z",
-          "duration": "PT9H14M25S"
+          "videoId": "D89sMixB38k",
+          "title": "교수님들이 얘기해주는 풀리지 않는 미스터리 모아보기 90분",
+          "channel": "역사를 보다",
+          "publishedAt": "2026-02-07T10:00:00Z",
+          "duration": "PT1H30M11S"
         },
         {
-          "videoId": "T7XAeLSszQQ",
-          "title": "[공포·미스테리] 임진왜란 때 실제 조선 무관이 남긴 ≪지옥여행기≫",
-          "channel": "괴담실록 [조선·동아시아 야사·괴담]",
-          "publishedAt": "2026-09-12T12:30:20Z",
-          "duration": "PT18M50S"
+          "videoId": "btX0WA0AbnU",
+          "title": "'아.. 결국 이래서 죽었나..' 천 년 전 우물에서 나온 기괴한 모습의 유골, 역사학자들 조차 경악한 이유 | KBS 역사스페셜 20120719 방송",
+          "channel": "KBS 다큐",
+          "publishedAt": "2026-07-13T05:00:31Z",
+          "duration": "PT47M11S"
         },
         {
-          "videoId": "O7BDR77i6aw",
-          "title": "신비한 고대문명 역사 미스테리 모음 연속재생 (수면영상,노동요 추천) | 디바제시카 인기영상",
-          "channel": "디바제시카 인기영상",
-          "publishedAt": "2024-11-25T04:00:24Z",
-          "duration": "PT1H46M40S"
+          "videoId": "dBJGPkGY6vM",
+          "title": "남극의 얼음 아래에는 무엇이 있을까요? (풀버전: 67분) Antarctica #우주다큐 #수면다큐?",
+          "channel": "우주의 발견",
+          "publishedAt": "2025-06-28T11:48:00Z",
+          "duration": "PT1H7M25S"
         },
         {
-          "videoId": "Kbkk07ebJu4",
-          "title": "[브금브금] 모험 탐험 미스테리 추리소설 읽을 때, 쓸 때 과몰입 서스펜스브금",
-          "channel": "브금브금 BGMBGM",
-          "publishedAt": "2025-08-27T08:51:17Z",
-          "duration": "PT56M59S"
+          "videoId": "B-aYqmOlrO4",
+          "title": "우주 다큐 - UFO 다큐멘터리 - MKS 특선  ( 한국어 더빙 ) - 전체 다큐멘터리",
+          "channel": "우주스페셜",
+          "publishedAt": "2020-12-30T13:00:04Z",
+          "duration": "PT1H6M2S"
         }
       ]
     },
@@ -3395,102 +3395,11 @@
           "duration": "PT17M34S"
         },
         {
-          "videoId": "c2KIpyV0_6E",
-          "title": "터프팅, 어렵지 않아요🙅‍♀️/원데이 클래스 브이로그/ Tufting one-day class",
-          "channel": "일일니나",
-          "publishedAt": "2022-01-31T12:08:19Z",
-          "duration": "PT3M5S"
-        },
-        {
           "videoId": "gp6Q289ktwU",
           "title": "미녀들의 머리를 만지면 다른 사람의 재능을 얻는 능력을 각성한 청년! 종문 내 모든 미녀들의 머리를 만지고, 평범한 잡역부에서 천재로 거듭난다!",
           "channel": "열혈 단막극ShortTV",
           "publishedAt": "2026-12-15T08:59:43Z",
           "duration": "PT1H51M36S"
-        },
-        {
-          "videoId": "Vsci6_gYqqs",
-          "title": "힐링댄스 맛보기 5분 | 초간단 훌라동작 배우기",
-          "channel": "하이훌라•슬퍼할 시간에 춤을 추겠어",
-          "publishedAt": "2021-08-08T13:36:06Z",
-          "duration": "PT4M23S"
-        },
-        {
-          "videoId": "JDeo1ne_I4I",
-          "title": "째히 하고 싶은 거 다 해 | 마카롱 원데이 클래스, 베이킹 브이로그, 핑크 마카롱, 딸기 뚱카롱 + 더현대 여의도 구경 | baking vlog, macaron",
-          "channel": "재희jaehee",
-          "publishedAt": "2021-03-14T09:51:30Z",
-          "duration": "PT12M31S"
-        },
-        {
-          "videoId": "sb_VGoCdv1U",
-          "title": "[HD]초보자를 위한 기계도면 보는 법 배우기 Part.2 치수와 표면거칠기 및 각종 기호",
-          "channel": "아이티동스쿨",
-          "publishedAt": "2023-12-06T01:34:31Z",
-          "duration": "PT31M25S"
-        },
-        {
-          "videoId": "DtxmeCy90sg",
-          "title": "테니스 레슨? 이렇게 시작하세요! (비용, 장단점, 준비물 다 알려드림 🤫)",
-          "channel": "한다면한다희: 테니스한다희",
-          "publishedAt": "2022-10-27T08:00:06Z",
-          "duration": "PT9M18S"
-        },
-        {
-          "videoId": "KbNlTvghFJY",
-          "title": "오버워치 에임 기본기 연습법~",
-          "channel": "바실리, 게임 아카데미",
-          "publishedAt": "2022-11-18T09:09:38Z",
-          "duration": "PT10M14S"
-        },
-        {
-          "videoId": "UYVx5amchUA",
-          "title": "[AI왕기초] 2025년 50,60대도 쉽게 따라하는 챗GPT 이 영상 하나로 끝!",
-          "channel": "스마트 라라힐",
-          "publishedAt": "2025-04-20T14:15:50Z",
-          "duration": "PT7M4S"
-        },
-        {
-          "videoId": "sVEn_v9axtM",
-          "title": "소서리스 전직업 스킬 구매 순서 알려드릴게요! [오딘: 미호TV]",
-          "channel": "미호TV",
-          "publishedAt": "2024-11-13T09:15:03Z",
-          "duration": "PT5M3S"
-        },
-        {
-          "videoId": "f3Ru1kCNMh8",
-          "title": "유데미 강의 오픈! 제작과정? 왜? 누구에게 추천하는지? 어떤 영어회화 강의인지? 자세히 말씀드릴게요 | 열심히 영어공부",
-          "channel": "열심히 Gillian",
-          "publishedAt": "2021-12-12T05:50:39Z",
-          "duration": "PT46M48S"
-        },
-        {
-          "videoId": "VRwB2im-6Uw",
-          "title": "포핸드 완전 정복[3편_레깅 쉽게 마스터하기]+한글자막",
-          "channel": "디와이테니스",
-          "publishedAt": "2020-10-10T03:19:10Z",
-          "duration": "PT6M48S"
-        },
-        {
-          "videoId": "6NYUI8LpcXE",
-          "title": "#1 비대면 GX수업 12월 1일 벨리댄스 배우기 1탄 Bellydance combination 1 - bum bum",
-          "channel": "chojinhwa",
-          "publishedAt": "2020-12-03T14:30:40Z",
-          "duration": "PT18M22S"
-        },
-        {
-          "videoId": "Uqv2tt_EDik",
-          "title": "“나를 영어 잘하게 만들어줄” 영어선생님 고르는 2가지 꿀팁 기준",
-          "channel": "매드코리안클래스",
-          "publishedAt": "2022-07-07T08:17:41Z",
-          "duration": "PT4M47S"
-        },
-        {
-          "videoId": "HO_CDMurFZQ",
-          "title": "하루에 하나씩 축구기술을 완벽하게 배워보자! #1",
-          "channel": "스폴투 카툰싸커",
-          "publishedAt": "2020-04-08T08:29:11Z",
-          "duration": "PT7M27S"
         },
         {
           "videoId": "cHK3YXYW2Vs",
@@ -3500,18 +3409,60 @@
           "duration": "PT22M20S"
         },
         {
-          "videoId": "zYi3AYmMEl0",
-          "title": "힘이 다가 아니다. 소리를 디자인하라! 바이올리니스트 박지혜의 톤 메이킹 꿀팁 | 어떻게 하면 삑사리 안나고 파워풀한 연주가 가능한가요? 큰소리 내는 #활테크닉 #바이올린활쓰기",
-          "channel": "박지혜 바이올린 꿀팁",
-          "publishedAt": "2025-04-30T09:30:05Z",
-          "duration": "PT23M43S"
+          "videoId": "Vsci6_gYqqs",
+          "title": "힐링댄스 맛보기 5분 | 초간단 훌라동작 배우기",
+          "channel": "하이훌라•슬퍼할 시간에 춤을 추겠어",
+          "publishedAt": "2021-08-08T13:36:06Z",
+          "duration": "PT4M23S"
         },
         {
-          "videoId": "yK1GtMMy6TU",
-          "title": "[첼린이의 독학] 첼로 연습 일기 3일차 (Self-taught beginner for Cello) - suzuki vol.1",
-          "channel": "Johanna's Violin Musics",
-          "publishedAt": "2020-10-19T14:28:35Z",
-          "duration": "PT16M54S"
+          "videoId": "UYVx5amchUA",
+          "title": "[AI왕기초] 2025년 50,60대도 쉽게 따라하는 챗GPT 이 영상 하나로 끝!",
+          "channel": "스마트 라라힐",
+          "publishedAt": "2025-04-20T14:15:50Z",
+          "duration": "PT7M4S"
+        },
+        {
+          "videoId": "KbNlTvghFJY",
+          "title": "오버워치 에임 기본기 연습법~",
+          "channel": "바실리, 게임 아카데미",
+          "publishedAt": "2022-11-18T09:09:38Z",
+          "duration": "PT10M14S"
+        },
+        {
+          "videoId": "DtxmeCy90sg",
+          "title": "테니스 레슨? 이렇게 시작하세요! (비용, 장단점, 준비물 다 알려드림 🤫)",
+          "channel": "한다면한다희: 테니스한다희",
+          "publishedAt": "2022-10-27T08:00:06Z",
+          "duration": "PT9M18S"
+        },
+        {
+          "videoId": "sb_VGoCdv1U",
+          "title": "[HD]초보자를 위한 기계도면 보는 법 배우기 Part.2 치수와 표면거칠기 및 각종 기호",
+          "channel": "아이티동스쿨",
+          "publishedAt": "2023-12-06T01:34:31Z",
+          "duration": "PT31M25S"
+        },
+        {
+          "videoId": "VRwB2im-6Uw",
+          "title": "포핸드 완전 정복[3편_레깅 쉽게 마스터하기]+한글자막",
+          "channel": "디와이테니스",
+          "publishedAt": "2020-10-10T03:19:10Z",
+          "duration": "PT6M48S"
+        },
+        {
+          "videoId": "Uqv2tt_EDik",
+          "title": "“나를 영어 잘하게 만들어줄” 영어선생님 고르는 2가지 꿀팁 기준",
+          "channel": "매드코리안클래스",
+          "publishedAt": "2022-07-07T08:17:41Z",
+          "duration": "PT4M47S"
+        },
+        {
+          "videoId": "c2KIpyV0_6E",
+          "title": "터프팅, 어렵지 않아요🙅‍♀️/원데이 클래스 브이로그/ Tufting one-day class",
+          "channel": "일일니나",
+          "publishedAt": "2022-01-31T12:08:19Z",
+          "duration": "PT3M5S"
         },
         {
           "videoId": "nXPGqf8ePNc",
@@ -3521,25 +3472,116 @@
           "duration": "PT14M48S"
         },
         {
+          "videoId": "6NYUI8LpcXE",
+          "title": "#1 비대면 GX수업 12월 1일 벨리댄스 배우기 1탄 Bellydance combination 1 - bum bum",
+          "channel": "chojinhwa",
+          "publishedAt": "2020-12-03T14:30:40Z",
+          "duration": "PT18M22S"
+        },
+        {
+          "videoId": "sVEn_v9axtM",
+          "title": "소서리스 전직업 스킬 구매 순서 알려드릴게요! [오딘: 미호TV]",
+          "channel": "미호TV",
+          "publishedAt": "2024-11-13T09:15:03Z",
+          "duration": "PT5M3S"
+        },
+        {
+          "videoId": "HO_CDMurFZQ",
+          "title": "하루에 하나씩 축구기술을 완벽하게 배워보자! #1",
+          "channel": "스폴투 카툰싸커",
+          "publishedAt": "2020-04-08T08:29:11Z",
+          "duration": "PT7M27S"
+        },
+        {
           "videoId": "HqXwaX7ZNR0",
           "title": "[비즈니스 일본어] 비즈니스 일본어 강의 보고 가세요💻✨ \"100가지 상황별 비즈니스 일본어\" 강의 맛보기(일본어고급, 비즈니스일본어회화, 일본어인강)",
           "channel": "다락원 일본어 회화, JLPT 인강",
           "publishedAt": "2026-02-04T09:00:31Z",
           "duration": "PT17M54S"
+        },
+        {
+          "videoId": "yhy82H1PGJ8",
+          "title": "베이직 카빙 이후엔 무얼 연습하나!? 정말 중요한 업&다운",
+          "channel": "팀씨티",
+          "publishedAt": "2022-01-19T11:38:07Z",
+          "duration": "PT20M29S"
+        },
+        {
+          "videoId": "MeAjWRsgX8g",
+          "title": "v초보운전v 후진주차 연습하기-수정까지 배웁니다(운전산삼 대발이ㅋ)driving solution/safe driving",
+          "channel": "대발이랑 안전운전",
+          "publishedAt": "2019-05-20T07:00:02Z",
+          "duration": "PT30M49S"
+        },
+        {
+          "videoId": "JDeo1ne_I4I",
+          "title": "째히 하고 싶은 거 다 해 | 마카롱 원데이 클래스, 베이킹 브이로그, 핑크 마카롱, 딸기 뚱카롱 + 더현대 여의도 구경 | baking vlog, macaron",
+          "channel": "재희jaehee",
+          "publishedAt": "2021-03-14T09:51:30Z",
+          "duration": "PT12M31S"
+        },
+        {
+          "videoId": "cCqmx1c5YkA",
+          "title": "★홈벨리댄스★아샤벨리 온라인벨리댄스 왕초급 클래스★초보벨리/홈 벨리댄스 따라하기!!",
+          "channel": "AshaDance TV",
+          "publishedAt": "2021-01-07T04:34:05Z",
+          "duration": "PT3M59S"
         }
       ]
     }
   ],
   "crisis": {
-    "updated_at": "2026-12-16T03:52:21Z",
+    "updated_at": "2026-12-16T19:04:26Z",
     "source": "whitelist+guarded_search",
     "videos": [
       {
-        "videoId": "LLgUlT_PsiA",
-        "title": "\"듣는 순간 잠들고 싶어지는 부드러운 빗소리\" 마음의 평온과 깊은 휴식을 선물하는 최고의 수면 유도 음악 - 편안한 밤, 스트레스 해소, 힐링 음악",
-        "channel": "Yunchan Lim - 수면 음악 프로듀서",
-        "publishedAt": "2026-12-13T12:01:28Z",
-        "duration": "PT2H3M33S"
+        "videoId": "lSkTjgpH4-8",
+        "title": "하얀 눈이 소복이 쌓이는 겨울 새벽 ☃ 잔잔한 음악들",
+        "channel": "BeiGe Mellow 베이지멜로우",
+        "publishedAt": "2026-12-15T05:55:20Z",
+        "duration": "PT2H22M50S"
+      },
+      {
+        "videoId": "0W1SRW6Sd4E",
+        "title": "레트로, 재즈 그리고 나른한 빗소리 ASMR",
+        "channel": "낮잠 NZ Ambience",
+        "publishedAt": "2026-12-15T12:49:18Z",
+        "duration": "PT7H1S"
+      },
+      {
+        "videoId": "Dlg5q-L_nGc",
+        "title": "10분후 검정화면 - 마음의 안정과 치유를 주는 빗소리, 불면증완화, 수면을 위한 차분한 빗소리 ASMR",
+        "channel": "Healing Now ",
+        "publishedAt": "2026-12-16T12:47:04Z",
+        "duration": "PT10H"
+      },
+      {
+        "videoId": "EcZJranl490",
+        "title": "10시간 수면음악「겨울 바다, 그리고 휴식」🎵 잔잔한음악, 힐링음악, 불면증음악 (Winter Sea)",
+        "channel": "힐링트리뮤직 Healing Tree Music & Sounds",
+        "publishedAt": "2026-12-15T14:00:08Z",
+        "duration": "PT10H2M7S"
+      },
+      {
+        "videoId": "NFgMkJt-CmY",
+        "title": "🌧️ 5분 후 검은 화면 | 힐링 숲길 잔잔한 빗소리와 천둥소리 | 불면증 완화 델타파 수면 유도 10시간",
+        "channel": "smilemedia",
+        "publishedAt": "2026-12-16T13:00:18Z",
+        "duration": "PT10H51S"
+      },
+      {
+        "videoId": "K2Bjqu7zXiM",
+        "title": "더 빨리 자는 수면 빗소리｜부드러운 수면유도 자연의 소리",
+        "channel": "카메랄라 힐링 빗소리",
+        "publishedAt": "2026-12-13T12:30:07Z",
+        "duration": "PT3H34S"
+      },
+      {
+        "videoId": "2uQV_fWljuE",
+        "title": "[Playlist] ☕ 음악이 좋아서 자꾸 가고 싶은 겨울 카페 | 아늑한 피아노, 카페음악, 휴식음악, 독서음악, 작업음악",
+        "channel": "마인드피아노 MIND PIANO",
+        "publishedAt": "2026-12-11T02:32:56Z",
+        "duration": "PT10H29S"
       },
       {
         "videoId": "alrpbI4ebXc",
@@ -3547,13 +3589,6 @@
         "channel": "브레이너 제이의 숙면 여행",
         "publishedAt": "2026-12-02T14:34:05Z",
         "duration": "PT8H22M21S"
-      },
-      {
-        "videoId": "Egk4ZMYOqoY",
-        "title": "사계절의 비가 내리는 날, 마음이 쉬어가는 힐링음악",
-        "channel": "뮤직 메이트 Music Mate",
-        "publishedAt": "2026-12-14T10:00:32Z",
-        "duration": "PT3H57M22S"
       },
       {
         "videoId": "4Evf00erQ90",
@@ -3570,11 +3605,11 @@
         "duration": "PT5H12M40S"
       },
       {
-        "videoId": "2uQV_fWljuE",
-        "title": "[Playlist] ☕ 음악이 좋아서 자꾸 가고 싶은 겨울 카페 | 아늑한 피아노, 카페음악, 휴식음악, 독서음악, 작업음악",
-        "channel": "마인드피아노 MIND PIANO",
-        "publishedAt": "2026-12-11T02:32:56Z",
-        "duration": "PT10H29S"
+        "videoId": "LLgUlT_PsiA",
+        "title": "\"듣는 순간 잠들고 싶어지는 부드러운 빗소리\" 마음의 평온과 깊은 휴식을 선물하는 최고의 수면 유도 음악 - 편안한 밤, 스트레스 해소, 힐링 음악",
+        "channel": "Yunchan Lim - 수면 음악 프로듀서",
+        "publishedAt": "2026-12-13T12:01:28Z",
+        "duration": "PT2H3M33S"
       },
       {
         "videoId": "t2B3n0OQqVE",
@@ -3584,11 +3619,11 @@
         "duration": "PT36M51S"
       },
       {
-        "videoId": "0W1SRW6Sd4E",
-        "title": "레트로, 재즈 그리고 나른한 빗소리 ASMR",
-        "channel": "낮잠 NZ Ambience",
-        "publishedAt": "2026-12-15T12:49:18Z",
-        "duration": "PT7H1S"
+        "videoId": "Egk4ZMYOqoY",
+        "title": "사계절의 비가 내리는 날, 마음이 쉬어가는 힐링음악",
+        "channel": "뮤직 메이트 Music Mate",
+        "publishedAt": "2026-12-14T10:00:32Z",
+        "duration": "PT3H57M22S"
       },
       {
         "videoId": "aK9x3i-H4Q0",
@@ -3598,13 +3633,6 @@
         "duration": "PT3H10M56S"
       },
       {
-        "videoId": "0WWQZ6V4pnE",
-        "title": "별일 아니었으면 좋겠다ㅣ양경민 에세이(글토크)ㅣ책 읽어주는 남자ㅣ잠잘 때 듣는ㅣ오디오북 ASMR",
-        "channel": "따듯한 목소리 현준",
-        "publishedAt": "2026-12-13T13:30:01Z",
-        "duration": "PT53M35S"
-      },
-      {
         "videoId": "2zofI4lnNM8",
         "title": "비 오는 날, 창가에서 일하는 시간｜빗소리와 타이핑 소리 ASMR 3시간",
         "channel": "소리바구니 SoriBaguni ASMR",
@@ -3612,25 +3640,25 @@
         "duration": "PT3H12S"
       },
       {
-        "videoId": "lSkTjgpH4-8",
-        "title": "하얀 눈이 소복이 쌓이는 겨울 새벽 ☃ 잔잔한 음악들",
+        "videoId": "0WWQZ6V4pnE",
+        "title": "별일 아니었으면 좋겠다ㅣ양경민 에세이(글토크)ㅣ책 읽어주는 남자ㅣ잠잘 때 듣는ㅣ오디오북 ASMR",
+        "channel": "따듯한 목소리 현준",
+        "publishedAt": "2026-12-13T13:30:01Z",
+        "duration": "PT53M35S"
+      },
+      {
+        "videoId": "NXa8yl9WtHk",
+        "title": "빗소리를 들으며 차분해지는 마음🌧 차분하고 잔잔한 힐링 피아노",
         "channel": "BeiGe Mellow 베이지멜로우",
-        "publishedAt": "2026-12-15T05:55:20Z",
-        "duration": "PT2H22M50S"
+        "publishedAt": "2026-12-10T04:15:16Z",
+        "duration": "PT2H22M34S"
       },
       {
-        "videoId": "EcZJranl490",
-        "title": "10시간 수면음악「겨울 바다, 그리고 휴식」🎵 잔잔한음악, 힐링음악, 불면증음악 (Winter Sea)",
-        "channel": "힐링트리뮤직 Healing Tree Music & Sounds",
-        "publishedAt": "2026-12-15T14:00:08Z",
-        "duration": "PT10H2M7S"
-      },
-      {
-        "videoId": "6C7JRkX1ILU",
-        "title": "🌧️ 5분 후 검은 화면 | 산동네 주택가 금속 지붕 빗소리 | 불면증, 델타파 천둥 10시간",
-        "channel": "smilemedia",
-        "publishedAt": "2026-12-13T13:00:02Z",
-        "duration": "PT10H1S"
+        "videoId": "MvNCKV-3T14",
+        "title": "마음의 불안이 사라지는, 겨울 시골집의 아궁이 ASMR",
+        "channel": "낮잠 NZ Ambience",
+        "publishedAt": "2026-12-10T12:28:24Z",
+        "duration": "PT7H1S"
       },
       {
         "videoId": "e8QkLCHKit8",
@@ -3640,39 +3668,11 @@
         "duration": "PT8H"
       },
       {
-        "videoId": "K2Bjqu7zXiM",
-        "title": "더 빨리 자는 수면 빗소리｜부드러운 수면유도 자연의 소리",
-        "channel": "카메랄라 힐링 빗소리",
-        "publishedAt": "2026-12-13T12:30:07Z",
-        "duration": "PT3H34S"
-      },
-      {
-        "videoId": "RpZ2RHN__G8",
-        "title": "힐링음악과 맑은 물소리 🌿 듣는 순간 마음이 편안해지는 최고의 자연 힐링 사운드 | 스트레스 단번에 날리는 곡, 깊은 휴식, 숙면 유도",
-        "channel": "Yunchan Lim - 수면 음악 프로듀서",
-        "publishedAt": "2026-12-09T23:00:36Z",
-        "duration": "PT3H15M38S"
-      },
-      {
-        "videoId": "2OnZba-GEh8",
-        "title": "🥱 교수님 목소리가 점점 멀어져요… 우주최강 졸린 철학 강의를 들으며 잠드는 뉴욕대학교 철학 강의실 | 3시간 수면 & 강의실 앰비언스 수면 사운드 [기상 알람 없음]",
-        "channel": "브레이너 제이의 숙면 여행",
-        "publishedAt": "2026-11-17T14:00:38Z",
-        "duration": "PT3H12S"
-      },
-      {
-        "videoId": "X57_6w6Dc_E",
-        "title": "마음을 포근하게 감싸주는 힐링음악ㅣ잔잔한 수면음악",
-        "channel": "뮤직 메이트 Music Mate",
-        "publishedAt": "2026-12-03T11:30:35Z",
-        "duration": "PT9H45M30S"
-      },
-      {
-        "videoId": "apDpRUhp2mg",
-        "title": "8시간 한없이 머무르고 싶은 푸른 바다 🌊 마음이 편안해지는 파도 소리 ASMR",
-        "channel": "힐링포유 Healing for you",
-        "publishedAt": "2026-09-28T12:57:26Z",
-        "duration": "PT8H"
+        "videoId": "OY73feaTFhk",
+        "title": "10시간 수면음악「우리의 따듯한 보금자리」🎵 편안한음악, 힐링음악, 불면증음악 (Our Time)",
+        "channel": "힐링트리뮤직 Healing Tree Music & Sounds",
+        "publishedAt": "2026-12-08T14:00:54Z",
+        "duration": "PT10H1M"
       }
     ]
   }
